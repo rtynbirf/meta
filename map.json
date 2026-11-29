@@ -1,59 +1,59 @@
 {
-  "generated_at": "2026-11-28T12:41:43+00:00",
+  "generated_at": "2026-11-29T12:55:47+00:00",
   "login": "rtynbirf",
-  "repos": 85,
-  "repos_listed": 85,
+  "repos": 86,
+  "repos_listed": 86,
   "stars": 3,
   "forks": 1,
   "languages": 7,
-  "pushed_30d": 85,
-  "repos_hash": "1413062004a5",
+  "pushed_30d": 86,
+  "repos_hash": "6de1520cdefc",
   "rows": [
     {
       "name": ".github",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "agryp",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "assembly-protocol",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "cell-rs",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "cell-swarm",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "cell65-host",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "JavaScript",
       "stars": 0
     },
     {
       "name": "code",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "combain-v2",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "JavaScript",
       "stars": 0
     },
@@ -65,7 +65,7 @@
     },
     {
       "name": "dogovor",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
@@ -77,7 +77,7 @@
     },
     {
       "name": "domovoy",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "PowerShell",
       "stars": 0
     },
@@ -89,55 +89,61 @@
     },
     {
       "name": "domovoy-tweaker",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "PowerShell",
       "stars": 0
     },
     {
       "name": "door-zero",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "edinyy-svod",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "ekonomika",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "ekspozicii",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "HTML",
       "stars": 0
     },
     {
       "name": "factum",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "fond-host",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "free-man",
+      "pushed": "2026-11-29",
+      "language": "Python",
+      "stars": 0
+    },
+    {
+      "name": "genesis-v05",
       "pushed": "2026-11-28",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "github-doctrine",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
@@ -149,7 +155,7 @@
     },
     {
       "name": "global-practice-atlas",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
@@ -161,31 +167,31 @@
     },
     {
       "name": "H-PE11-PHOENIX",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "PowerShell",
       "stars": 0
     },
     {
       "name": "hologram",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "index",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "inv-automat",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "invariant-manifest",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
@@ -197,19 +203,19 @@
     },
     {
       "name": "karta",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "kb",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "khozyain",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
@@ -221,19 +227,19 @@
     },
     {
       "name": "lean-canon",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Lean",
       "stars": 1
     },
     {
       "name": "lex-naturae",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "lfs-core",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
@@ -251,31 +257,31 @@
     },
     {
       "name": "meta",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "meta-layer-kit",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "nemoy-svidetel",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "neutral-browser",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Rust",
       "stars": 0
     },
     {
       "name": "noosetka",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
@@ -305,7 +311,7 @@
     },
     {
       "name": "polymat-hive",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
@@ -329,13 +335,13 @@
     },
     {
       "name": "polymath-core",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "polymath-gen",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
@@ -347,7 +353,7 @@
     },
     {
       "name": "polymath-os",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
@@ -371,13 +377,13 @@
     },
     {
       "name": "release-vault",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "relomat",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
@@ -389,31 +395,31 @@
     },
     {
       "name": "repo-doctrine",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "repo-seed",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "revo",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "rtynbirf",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "rtynbirf.github.io",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "HTML",
       "stars": 0
     },
@@ -425,13 +431,13 @@
     },
     {
       "name": "runtime-protocol",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "ruvson",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
@@ -449,13 +455,13 @@
     },
     {
       "name": "singulyar",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "HTML",
       "stars": 0
     },
     {
       "name": "singulyar-a0-audit",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 0
     },
@@ -473,7 +479,7 @@
     },
     {
       "name": "uace",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "JavaScript",
       "stars": 0
     },
@@ -497,7 +503,7 @@
     },
     {
       "name": "voice-atlas-llm",
-      "pushed": "2026-11-28",
+      "pushed": "2026-11-29",
       "language": "Python",
       "stars": 1
     },
