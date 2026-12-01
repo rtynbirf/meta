@@ -1,19 +1,19 @@
 # МЕТА-КАРТА ВСЕЛЕННОЙ rtynbirf
 
 Собрана `meta_snapshot.py` из публичного API GitHub: только данные, видимые любому.
-Сборка: `2026-12-01T11:11:58+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
+Сборка: `2026-12-01T14:42:24+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
 
 ## Итог
 
 | Показатель | Значение |
 |---|---|
-| repos | <!--c:repos-->88<!--/c--> |
-| repos_listed | <!--c:repos_listed-->88<!--/c--> |
+| repos | <!--c:repos-->90<!--/c--> |
+| repos_listed | <!--c:repos_listed-->90<!--/c--> |
 | stars | <!--c:stars-->3<!--/c--> |
 | forks | <!--c:forks-->1<!--/c--> |
 | languages | <!--c:languages-->7<!--/c--> |
-| pushed_30d | <!--c:pushed_30d-->88<!--/c--> |
-| repos_hash | <!--c:repos_hash-->8415220f42af<!--/c--> |
+| pushed_30d | <!--c:pushed_30d-->90<!--/c--> |
+| repos_hash | <!--c:repos_hash-->e618267ce118<!--/c--> |
 
 ## Репозитории (информационно; бот пересобирает карту)
 
@@ -64,6 +64,7 @@
 | markitdown | 2026-12-01 | Python | 0 |
 | meta | 2026-12-01 | Python | 0 |
 | meta-layer-kit | 2026-12-01 | Python | 0 |
+| mirror-vault | 2026-12-01 | — | 0 |
 | nemoy-svidetel | 2026-12-01 | Python | 0 |
 | neutral-browser | 2026-12-01 | Rust | 0 |
 | noosetka | 2026-12-01 | Python | 0 |
@@ -72,41 +73,42 @@
 | polimat-hub | 2026-12-01 | Python | 0 |
 | polimat-task174 | 2026-12-01 | Python | 0 |
 | polymat-hive | 2026-12-01 | Python | 0 |
-| polymath-atlas | 2026-11-30 | Python | 0 |
+| polymath-atlas | 2026-12-01 | Python | 0 |
 | POLYMATH-ATLAS-GESTALT-CANON | 2026-12-01 | Lean | 0 |
-| polymath-atlas-v107 | 2026-11-30 | Python | 1 |
-| polymath-core | 2026-11-30 | Python | 0 |
-| polymath-gen | 2026-11-30 | Python | 0 |
-| polymath-multiagent | 2026-11-30 | Python | 0 |
-| polymath-os | 2026-11-30 | Python | 0 |
-| polymath-stckg-core | 2026-11-30 | Lean | 0 |
-| polymath-tools-atlas | 2026-11-30 | HTML | 0 |
-| red-thread-debt-audit | 2026-11-30 | Python | 0 |
-| release-vault | 2026-11-30 | Python | 0 |
-| relomat | 2026-11-30 | Python | 0 |
-| rent-mechanism-q43 | 2026-11-30 | Python | 0 |
-| repo-doctrine | 2026-11-30 | Python | 0 |
-| repo-seed | 2026-11-30 | Python | 0 |
-| revo | 2026-11-30 | Python | 0 |
+| polymath-atlas-v107 | 2026-12-01 | Python | 1 |
+| polymath-core | 2026-12-01 | Python | 0 |
+| polymath-gen | 2026-12-01 | Python | 0 |
+| polymath-multiagent | 2026-12-01 | Python | 0 |
+| polymath-os | 2026-12-01 | Python | 0 |
+| polymath-stckg-core | 2026-12-01 | Lean | 0 |
+| polymath-tools-atlas | 2026-12-01 | HTML | 0 |
+| red-thread-debt-audit | 2026-12-01 | Python | 0 |
+| release-vault | 2026-12-01 | Python | 0 |
+| relomat | 2026-12-01 | Python | 0 |
+| rent-mechanism-q43 | 2026-12-01 | Python | 0 |
+| repo-doctrine | 2026-12-01 | Python | 0 |
+| repo-seed | 2026-12-01 | Python | 0 |
+| revo | 2026-12-01 | Python | 0 |
 | rtynbirf | 2026-12-01 | Python | 0 |
-| rtynbirf.github.io | 2026-11-30 | HTML | 0 |
-| rumu | 2026-11-30 | Python | 0 |
-| runtime-protocol | 2026-11-30 | Python | 0 |
-| ruvson | 2026-11-30 | Python | 0 |
-| ruvson-lyrics | 2026-11-30 | JavaScript | 0 |
-| ruvson-rse2 | 2026-11-30 | Python | 0 |
-| singulyar | 2026-11-30 | HTML | 0 |
+| rtynbirf.github.io | 2026-12-01 | HTML | 0 |
+| rumu | 2026-12-01 | Python | 0 |
+| runtime-protocol | 2026-12-01 | Python | 0 |
+| ruvson | 2026-12-01 | Python | 0 |
+| ruvson-lyrics | 2026-12-01 | JavaScript | 0 |
+| ruvson-rse2 | 2026-12-01 | Python | 0 |
+| singulyar | 2026-12-01 | HTML | 0 |
 | singulyar-a0-audit | 2026-11-30 | Python | 0 |
-| singulyar-llm | 2026-11-30 | Python | 0 |
-| task-graph-propagator | 2026-11-30 | Python | 0 |
-| uace | 2026-11-30 | JavaScript | 0 |
-| uace-pml | 2026-11-30 | JavaScript | 0 |
-| uace-polymat | 2026-11-30 | JavaScript | 0 |
+| singulyar-llm | 2026-12-01 | Python | 0 |
+| svobodny-dom | 2026-12-01 | JavaScript | 0 |
+| task-graph-propagator | 2026-12-01 | Python | 0 |
+| uace | 2026-12-01 | JavaScript | 0 |
+| uace-pml | 2026-12-01 | JavaScript | 0 |
+| uace-polymat | 2026-12-01 | JavaScript | 0 |
 | universal-agent | 2026-11-30 | Python | 0 |
-| voice-atlas-llm | 2026-11-30 | Python | 1 |
-| web-evolution-1991-2026 | 2026-11-30 | HTML | 0 |
-| windows-chronicle | 2026-11-30 | Python | 0 |
-| yazyk-skvoz-epohi | 2026-11-30 | HTML | 0 |
+| voice-atlas-llm | 2026-12-01 | Python | 1 |
+| web-evolution-1991-2026 | 2026-12-01 | HTML | 0 |
+| windows-chronicle | 2026-12-01 | Python | 0 |
+| yazyk-skvoz-epohi | 2026-12-01 | HTML | 0 |
 
 ---
 *Карту вписал генератор из живого API; подделку ловит `drift` и красный CI.*

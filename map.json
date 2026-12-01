@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-01T11:11:58+00:00",
+  "generated_at": "2026-12-01T14:42:24+00:00",
   "login": "rtynbirf",
-  "repos": 88,
-  "repos_listed": 88,
+  "repos": 90,
+  "repos_listed": 90,
   "stars": 3,
   "forks": 1,
   "languages": 7,
-  "pushed_30d": 88,
-  "repos_hash": "8415220f42af",
+  "pushed_30d": 90,
+  "repos_hash": "e618267ce118",
   "rows": [
     {
       "name": ".github",
@@ -280,6 +280,12 @@
       "stars": 0
     },
     {
+      "name": "mirror-vault",
+      "pushed": "2026-12-01",
+      "language": "—",
+      "stars": 0
+    },
+    {
       "name": "nemoy-svidetel",
       "pushed": "2026-12-01",
       "language": "Python",
@@ -329,7 +335,7 @@
     },
     {
       "name": "polymath-atlas",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "Python",
       "stars": 0
     },
@@ -341,85 +347,85 @@
     },
     {
       "name": "polymath-atlas-v107",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "Python",
       "stars": 1
     },
     {
       "name": "polymath-core",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "polymath-gen",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "polymath-multiagent",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "polymath-os",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "polymath-stckg-core",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "Lean",
       "stars": 0
     },
     {
       "name": "polymath-tools-atlas",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "HTML",
       "stars": 0
     },
     {
       "name": "red-thread-debt-audit",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "release-vault",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "relomat",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "rent-mechanism-q43",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "repo-doctrine",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "repo-seed",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "revo",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "Python",
       "stars": 0
     },
@@ -431,43 +437,43 @@
     },
     {
       "name": "rtynbirf.github.io",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "HTML",
       "stars": 0
     },
     {
       "name": "rumu",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "runtime-protocol",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "ruvson",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "ruvson-lyrics",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "JavaScript",
       "stars": 0
     },
     {
       "name": "ruvson-rse2",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "singulyar",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "HTML",
       "stars": 0
     },
@@ -479,31 +485,37 @@
     },
     {
       "name": "singulyar-llm",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "Python",
       "stars": 0
     },
     {
+      "name": "svobodny-dom",
+      "pushed": "2026-12-01",
+      "language": "JavaScript",
+      "stars": 0
+    },
+    {
       "name": "task-graph-propagator",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "uace",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "JavaScript",
       "stars": 0
     },
     {
       "name": "uace-pml",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "JavaScript",
       "stars": 0
     },
     {
       "name": "uace-polymat",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "JavaScript",
       "stars": 0
     },
@@ -515,25 +527,25 @@
     },
     {
       "name": "voice-atlas-llm",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "Python",
       "stars": 1
     },
     {
       "name": "web-evolution-1991-2026",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "HTML",
       "stars": 0
     },
     {
       "name": "windows-chronicle",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "Python",
       "stars": 0
     },
     {
       "name": "yazyk-skvoz-epohi",
-      "pushed": "2026-11-30",
+      "pushed": "2026-12-01",
       "language": "HTML",
       "stars": 0
     }
