@@ -4,6 +4,7 @@ on:
     branches: [main]
   schedule:
     - cron: "0 4 * * *"
+  workflow_dispatch: {}
 permissions:
   contents: write
 jobs:
@@ -22,5 +23,11 @@ jobs:
             echo "карта актуальна"
           else
             git commit -qm "meta: карта пересобрана из живого API"
-            git push
+            ok=""
+            for i in 1 2 3; do
+              if git push origin HEAD:main; then ok=1; break; fi
+              git fetch origin main
+              git pull --rebase origin main
+            done
+            [ -n "$ok" ] || { echo "push не прошёл за 3 попытки (правило 4)"; exit 1; }
           fi
