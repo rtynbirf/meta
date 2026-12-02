@@ -1,7 +1,7 @@
 # МЕТА-КАРТА ВСЕЛЕННОЙ rtynbirf
 
 Собрана `meta_snapshot.py` из публичного API GitHub: только данные, видимые любому.
-Сборка: `2026-12-02T08:54:47+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
+Сборка: `2026-12-02T10:33:08+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
 
 ## Итог
 
@@ -27,7 +27,7 @@
 | cell65-host | 2026-12-02 | JavaScript | 0 |
 | code | 2026-12-02 | Python | 0 |
 | combain-v2 | 2026-12-02 | JavaScript | 0 |
-| commons | 2026-12-01 | Python | 0 |
+| commons | 2026-12-02 | Python | 0 |
 | disciplina-myshleniya | 2026-12-02 | HTML | 0 |
 | dogovor | 2026-12-02 | Python | 0 |
 | domovenok | 2026-12-02 | TypeScript | 0 |
@@ -96,7 +96,7 @@
 | ruvson | 2026-12-02 | Python | 0 |
 | ruvson-lyrics | 2026-12-02 | JavaScript | 0 |
 | ruvson-rse2 | 2026-12-02 | Python | 0 |
-| singulyar | 2026-12-01 | HTML | 0 |
+| singulyar | 2026-12-02 | HTML | 0 |
 | singulyar-a0-audit | 2026-12-02 | Python | 0 |
 | singulyar-llm | 2026-12-02 | Python | 0 |
 | svobodny-dom | 2026-12-02 | JavaScript | 0 |
