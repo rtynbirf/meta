@@ -1,5 +1,6 @@
 name: meta-drift
 on:
+  workflow_dispatch: {}
   push:
   pull_request:
   schedule:
