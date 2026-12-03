@@ -1,7 +1,7 @@
 # МЕТА-КАРТА ВСЕЛЕННОЙ rtynbirf
 
 Собрана `meta_snapshot.py` из публичного API GitHub: только данные, видимые любому.
-Сборка: `2026-12-03T00:53:34+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
+Сборка: `2026-12-03T01:00:07+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
 
 ## Итог
 
@@ -23,7 +23,7 @@
 | agryp | 2026-12-02 | Python | 0 |
 | assembly-protocol | 2026-12-02 | Python | 0 |
 | cell-rs | 2026-12-02 | Python | 0 |
-| cell-swarm | 2026-12-02 | Python | 0 |
+| cell-swarm | 2026-12-03 | Python | 0 |
 | cell65-host | 2026-12-02 | JavaScript | 0 |
 | code | 2026-12-02 | Python | 0 |
 | combain-v2 | 2026-12-02 | JavaScript | 0 |
@@ -62,7 +62,7 @@
 | lfs-core | 2026-12-02 | Python | 0 |
 | linguistic-code | 2026-12-02 | Python | 0 |
 | markitdown | 2026-12-02 | Python | 0 |
-| meta | 2026-12-02 | Python | 0 |
+| meta | 2026-12-03 | Python | 0 |
 | meta-layer-kit | 2026-12-02 | Python | 0 |
 | mirror-vault | 2026-12-02 | Python | 0 |
 | nemoy-svidetel | 2026-12-02 | Python | 0 |
