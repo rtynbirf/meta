@@ -1,7 +1,8 @@
 # МЕТА-КАРТА ВСЕЛЕННОЙ rtynbirf
 
 Собрана `meta_snapshot.py` из публичного API GitHub: только данные, видимые любому.
-Сборка: `2026-12-03T01:00:07+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
+Сборка: `2026-12-03T07:01:50+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
+офлайн-реплей захвата живого API от 2026-12-03T07:15:00Z. Пропуски заполнит бот из живого API.
 
 ## Итог
 
@@ -68,12 +69,12 @@
 | nemoy-svidetel | 2026-12-02 | Python | 0 |
 | neutral-browser | 2026-12-02 | Rust | 0 |
 | noosetka | 2026-12-02 | Python | 0 |
-| nous | 2026-12-02 | Python | 0 |
+| nous | 2026-12-03 | Python | 0 |
 | os-forge | 2026-12-02 | Python | 0 |
 | phoenix-engine | 2026-12-02 | HTML | 0 |
 | polimat-hub | 2026-12-02 | Python | 0 |
 | polimat-task174 | 2026-12-02 | Python | 0 |
-| polymat-hive | 2026-12-02 | Python | 0 |
+| polymat-hive | 2026-12-03 | Python | 0 |
 | polymath-atlas | 2026-12-02 | Python | 0 |
 | POLYMATH-ATLAS-GESTALT-CANON | 2026-12-02 | Lean | 0 |
 | polymath-atlas-v107 | 2026-12-02 | Python | 1 |
@@ -87,17 +88,17 @@
 | release-vault | 2026-12-02 | Python | 0 |
 | relomat | 2026-12-02 | Python | 0 |
 | rent-mechanism-q43 | 2026-12-02 | Python | 0 |
-| repo-doctrine | 2026-12-02 | Python | 0 |
+| repo-doctrine | 2026-12-03 | Python | 0 |
 | repo-seed | 2026-12-02 | Python | 0 |
 | revo | 2026-12-02 | Python | 0 |
-| rtynbirf | 2026-12-02 | Python | 0 |
+| rtynbirf | 2026-12-03 | Python | 0 |
 | rtynbirf.github.io | 2026-12-02 | HTML | 0 |
 | rumu | 2026-12-02 | Python | 0 |
 | runtime-protocol | 2026-12-02 | Python | 0 |
 | ruvson | 2026-12-02 | Python | 0 |
 | ruvson-lyrics | 2026-12-02 | JavaScript | 0 |
 | ruvson-rse2 | 2026-12-02 | Python | 0 |
-| singulyar | 2026-12-02 | HTML | 0 |
+| singulyar | 2026-12-03 | HTML | 0 |
 | singulyar-a0-audit | 2026-12-02 | Python | 0 |
 | singulyar-llm | 2026-12-02 | Python | 0 |
 | svobodny-dom | 2026-12-02 | JavaScript | 0 |
