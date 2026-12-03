@@ -1,19 +1,19 @@
 # МЕТА-КАРТА ВСЕЛЕННОЙ rtynbirf
 
 Собрана `meta_snapshot.py` из публичного API GitHub: только данные, видимые любому.
-Сборка: `2026-12-02T11:49:10+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
+Сборка: `2026-12-03T00:53:34+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
 
 ## Итог
 
 | Показатель | Значение |
 |---|---|
-| repos | <!--c:repos-->90<!--/c--> |
-| repos_listed | <!--c:repos_listed-->90<!--/c--> |
+| repos | <!--c:repos-->91<!--/c--> |
+| repos_listed | <!--c:repos_listed-->91<!--/c--> |
 | stars | <!--c:stars-->3<!--/c--> |
 | forks | <!--c:forks-->1<!--/c--> |
 | languages | <!--c:languages-->7<!--/c--> |
-| pushed_30d | <!--c:pushed_30d-->90<!--/c--> |
-| repos_hash | <!--c:repos_hash-->e618267ce118<!--/c--> |
+| pushed_30d | <!--c:pushed_30d-->91<!--/c--> |
+| repos_hash | <!--c:repos_hash-->c09c2effb16a<!--/c--> |
 
 ## Репозитории (информационно; бот пересобирает карту)
 
@@ -38,7 +38,7 @@
 | edinyy-svod | 2026-12-02 | Python | 0 |
 | ekonomika | 2026-12-02 | Python | 0 |
 | ekspozicii | 2026-12-02 | HTML | 0 |
-| factum | 2026-12-02 | Python | 0 |
+| factum | 2026-12-03 | Python | 0 |
 | fond-host | 2026-12-02 | Python | 0 |
 | free-man | 2026-12-02 | Python | 0 |
 | genesis-v05 | 2026-12-02 | Python | 0 |
@@ -48,7 +48,7 @@
 | global-video-platforms-registry | 2026-12-02 | Python | 0 |
 | H-PE11-PHOENIX | 2026-12-02 | Python | 0 |
 | hologram | 2026-12-02 | Python | 0 |
-| index | 2026-12-02 | Python | 0 |
+| index | 2026-12-03 | Python | 0 |
 | inv-automat | 2026-12-02 | Python | 0 |
 | invariant-manifest | 2026-12-02 | Python | 0 |
 | karaoke-dream | 2026-12-02 | Python | 0 |
@@ -64,12 +64,13 @@
 | markitdown | 2026-12-02 | Python | 0 |
 | meta | 2026-12-02 | Python | 0 |
 | meta-layer-kit | 2026-12-02 | Python | 0 |
-| mirror-vault | 2026-12-02 | — | 0 |
+| mirror-vault | 2026-12-02 | Python | 0 |
 | nemoy-svidetel | 2026-12-02 | Python | 0 |
 | neutral-browser | 2026-12-02 | Rust | 0 |
 | noosetka | 2026-12-02 | Python | 0 |
 | nous | 2026-12-02 | Python | 0 |
 | os-forge | 2026-12-02 | Python | 0 |
+| phoenix-engine | 2026-12-02 | HTML | 0 |
 | polimat-hub | 2026-12-02 | Python | 0 |
 | polimat-task174 | 2026-12-02 | Python | 0 |
 | polymat-hive | 2026-12-02 | Python | 0 |
