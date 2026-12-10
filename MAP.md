@@ -1,7 +1,7 @@
 # МЕТА-КАРТА ВСЕЛЕННОЙ rtynbirf
 
 Собрана `meta_snapshot.py` из публичного API GitHub: только данные, видимые любому.
-Сборка: `2026-12-10T19:18:05+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
+Сборка: `2026-12-10T22:27:13+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
 
 ## Итог
 
@@ -19,10 +19,10 @@
 
 | Репозиторий | Последний пуш | Язык | ★ |
 |---|---|---|---|
-| .github | 2026-12-09 | Python | 0 |
-| agryp | 2026-12-09 | Python | 0 |
+| .github | 2026-12-10 | Python | 0 |
+| agryp | 2026-12-10 | Python | 0 |
 | assembly-protocol | 2026-12-10 | Python | 0 |
-| cell-rs | 2026-12-09 | Python | 0 |
+| cell-rs | 2026-12-10 | Python | 0 |
 | cell-swarm | 2026-12-10 | Python | 0 |
 | cell65-host | 2026-12-10 | JavaScript | 0 |
 | code | 2026-12-10 | Python | 0 |
@@ -70,7 +70,7 @@
 | noosetka | 2026-12-10 | Python | 0 |
 | nous | 2026-12-10 | Python | 0 |
 | os-forge | 2026-12-10 | Python | 0 |
-| phoenix-engine | 2026-12-09 | HTML | 0 |
+| phoenix-engine | 2026-12-10 | HTML | 0 |
 | polimat-hub | 2026-12-10 | Python | 0 |
 | polimat-task174 | 2026-12-10 | Python | 0 |
 | polymat-hive | 2026-12-10 | Python | 0 |
@@ -84,10 +84,10 @@
 | polymath-stckg-core | 2026-12-10 | Lean | 0 |
 | polymath-tools-atlas | 2026-12-10 | HTML | 0 |
 | red-thread-debt-audit | 2026-12-09 | Python | 0 |
-| release-vault | 2026-12-09 | Python | 0 |
-| relomat | 2026-12-09 | Python | 0 |
+| release-vault | 2026-12-10 | Python | 0 |
+| relomat | 2026-12-10 | Python | 0 |
 | rent-mechanism-q43 | 2026-12-09 | Python | 0 |
-| repo-doctrine | 2026-12-09 | Python | 0 |
+| repo-doctrine | 2026-12-10 | Python | 0 |
 | repo-seed | 2026-12-10 | Python | 0 |
 | revo | 2026-12-10 | Python | 0 |
 | rtynbirf | 2026-12-10 | Python | 0 |
