@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-15T12:17:01+00:00",
+ "captured_at": "2026-12-15T12:17:40+00:00",
  "profile": {
   "login": "rtynbirf",
   "id": 119601232,
@@ -18,7 +18,7 @@
   "events_url": "https://api.github.com/users/rtynbirf/events{/privacy}",
   "received_events_url": "https://api.github.com/users/rtynbirf/received_events",
   "type": "User",
-  "user_view_type": "private",
+  "user_view_type": "public",
   "site_admin": false,
   "name": "Полимат-Универсум",
   "company": null,
@@ -33,19 +33,7 @@
   "followers": 1,
   "following": 1,
   "created_at": "2022-12-01T13:13:13Z",
-  "updated_at": "2026-12-08T14:30:18Z",
-  "private_gists": 0,
-  "total_private_repos": 0,
-  "owned_private_repos": 0,
-  "disk_usage": 1738120,
-  "collaborators": 0,
-  "two_factor_authentication": true,
-  "plan": {
-   "name": "free",
-   "space": 976562499,
-   "collaborators": 0,
-   "private_repos": 10000
-  }
+  "updated_at": "2026-12-08T14:30:18Z"
  },
  "repos": [
   {
@@ -117,7 +105,7 @@
    "deployments_url": "https://api.github.com/repos/rtynbirf/.github/deployments",
    "created_at": "2026-11-06T14:41:00Z",
    "updated_at": "2026-12-01T12:10:28Z",
-   "pushed_at": "2026-12-15T12:16:25Z",
+   "pushed_at": "2026-12-15T12:17:37Z",
    "git_url": "git://github.com/rtynbirf/.github.git",
    "ssh_url": "git@github.com:rtynbirf/.github.git",
    "clone_url": "https://github.com/rtynbirf/.github.git",
@@ -160,14 +148,7 @@
    "forks": 0,
    "open_issues": 9,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1472306470,
@@ -238,7 +219,7 @@
    "deployments_url": "https://api.github.com/repos/rtynbirf/meta/deployments",
    "created_at": "2026-11-25T20:29:11Z",
    "updated_at": "2026-12-02T11:56:21Z",
-   "pushed_at": "2026-12-15T12:14:04Z",
+   "pushed_at": "2026-12-15T12:17:27Z",
    "git_url": "git://github.com/rtynbirf/meta.git",
    "ssh_url": "git@github.com:rtynbirf/meta.git",
    "clone_url": "https://github.com/rtynbirf/meta.git",
@@ -286,14 +267,7 @@
    "forks": 0,
    "open_issues": 4,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1453246044,
@@ -407,14 +381,7 @@
    "forks": 0,
    "open_issues": 4,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1436061692,
@@ -530,14 +497,7 @@
    "forks": 0,
    "open_issues": 5,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1400401778,
@@ -652,14 +612,7 @@
    "forks": 0,
    "open_issues": 69,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1451931465,
@@ -775,14 +728,7 @@
    "forks": 0,
    "open_issues": 5,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1456693617,
@@ -899,14 +845,7 @@
    "forks": 0,
    "open_issues": 5,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1446183793,
@@ -1023,14 +962,7 @@
    "forks": 0,
    "open_issues": 10,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1402043706,
@@ -1147,14 +1079,7 @@
    "forks": 0,
    "open_issues": 5,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1471747309,
@@ -1269,14 +1194,7 @@
    "forks": 0,
    "open_issues": 7,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1474684572,
@@ -1394,14 +1312,7 @@
    "forks": 0,
    "open_issues": 8,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1452658905,
@@ -1515,14 +1426,7 @@
    "forks": 0,
    "open_issues": 3,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1449782463,
@@ -1641,14 +1545,7 @@
    "forks": 0,
    "open_issues": 3,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1449695807,
@@ -1764,14 +1661,7 @@
    "forks": 0,
    "open_issues": 10,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1453731246,
@@ -1886,14 +1776,7 @@
    "forks": 0,
    "open_issues": 4,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1448813883,
@@ -2009,14 +1892,7 @@
    "forks": 0,
    "open_issues": 0,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1452356132,
@@ -2130,14 +2006,7 @@
    "forks": 0,
    "open_issues": 7,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1432447210,
@@ -2251,14 +2120,7 @@
    "forks": 1,
    "open_issues": 7,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1459984601,
@@ -2374,14 +2236,7 @@
    "forks": 0,
    "open_issues": 13,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1441214730,
@@ -2498,14 +2353,7 @@
    "forks": 0,
    "open_issues": 8,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1437162597,
@@ -2621,14 +2469,7 @@
    "forks": 0,
    "open_issues": 3,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1446675709,
@@ -2742,14 +2583,7 @@
    "forks": 0,
    "open_issues": 5,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1452569260,
@@ -2870,14 +2704,7 @@
    "forks": 0,
    "open_issues": 5,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1441219337,
@@ -2994,14 +2821,7 @@
    "forks": 0,
    "open_issues": 1,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1449050324,
@@ -3118,14 +2938,7 @@
    "forks": 0,
    "open_issues": 1,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1449589000,
@@ -3241,14 +3054,7 @@
    "forks": 0,
    "open_issues": 5,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1449622439,
@@ -3365,14 +3171,7 @@
    "forks": 0,
    "open_issues": 1,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1448636785,
@@ -3488,14 +3287,7 @@
    "forks": 0,
    "open_issues": 2,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1434135457,
@@ -3613,14 +3405,7 @@
    "forks": 0,
    "open_issues": 7,
    "watchers": 1,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1421942880,
@@ -3738,14 +3523,7 @@
    "forks": 0,
    "open_issues": 11,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1453245430,
@@ -3859,14 +3637,7 @@
    "forks": 0,
    "open_issues": 3,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1449371805,
@@ -3981,14 +3752,7 @@
    "forks": 0,
    "open_issues": 7,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1453246294,
@@ -4102,14 +3866,7 @@
    "forks": 0,
    "open_issues": 5,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1450557168,
@@ -4224,14 +3981,7 @@
    "forks": 0,
    "open_issues": 7,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1465298055,
@@ -4346,14 +4096,7 @@
    "forks": 0,
    "open_issues": 3,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1445669249,
@@ -4467,14 +4210,7 @@
    "forks": 0,
    "open_issues": 7,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1437663108,
@@ -4590,14 +4326,7 @@
    "forks": 0,
    "open_issues": 6,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1453245578,
@@ -4712,14 +4441,7 @@
    "forks": 0,
    "open_issues": 6,
    "watchers": 1,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1459788225,
@@ -4840,14 +4562,7 @@
    "forks": 0,
    "open_issues": 3,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1449805203,
@@ -4964,14 +4679,7 @@
    "forks": 0,
    "open_issues": 4,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1460652144,
@@ -5086,14 +4794,124 @@
    "forks": 0,
    "open_issues": 4,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
+  },
+  {
+   "id": 1432728856,
+   "node_id": "R_kgDOVWW1GA",
+   "name": "global-video-platforms-registry",
+   "full_name": "rtynbirf/global-video-platforms-registry",
+   "private": false,
+   "owner": {
+    "login": "rtynbirf",
+    "id": 119601232,
+    "node_id": "U_kgDOByD4UA",
+    "avatar_url": "https://avatars.githubusercontent.com/u/119601232?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/rtynbirf",
+    "html_url": "https://github.com/rtynbirf",
+    "followers_url": "https://api.github.com/users/rtynbirf/followers",
+    "following_url": "https://api.github.com/users/rtynbirf/following{/other_user}",
+    "gists_url": "https://api.github.com/users/rtynbirf/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/rtynbirf/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/rtynbirf/subscriptions",
+    "organizations_url": "https://api.github.com/users/rtynbirf/orgs",
+    "repos_url": "https://api.github.com/users/rtynbirf/repos",
+    "events_url": "https://api.github.com/users/rtynbirf/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/rtynbirf/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "html_url": "https://github.com/rtynbirf/global-video-platforms-registry",
+   "description": "Верифицированный реестр 1071 видеоплатформ (1032 активных) — окт 2026. CSV/JSON/XLSX/PDF + методология + evidence",
+   "fork": false,
+   "url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry",
+   "forks_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/forks",
+   "keys_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/keys{/key_id}",
+   "collaborators_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/collaborators{/collaborator}",
+   "teams_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/teams",
+   "hooks_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/hooks",
+   "issue_events_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/issues/events{/number}",
+   "events_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/events",
+   "assignees_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/assignees{/user}",
+   "branches_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/branches{/branch}",
+   "tags_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/tags",
+   "blobs_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/git/blobs{/sha}",
+   "git_tags_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/git/tags{/sha}",
+   "git_refs_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/git/refs{/sha}",
+   "trees_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/git/trees{/sha}",
+   "statuses_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/statuses/{sha}",
+   "languages_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/languages",
+   "stargazers_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/stargazers",
+   "contributors_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/contributors",
+   "subscribers_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/subscribers",
+   "subscription_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/subscription",
+   "commits_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/commits{/sha}",
+   "git_commits_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/git/commits{/sha}",
+   "comments_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/comments{/number}",
+   "issue_comment_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/issues/comments{/number}",
+   "contents_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/contents/{+path}",
+   "compare_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/compare/{base}...{head}",
+   "merges_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/merges",
+   "archive_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/{archive_format}{/ref}",
+   "downloads_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/downloads",
+   "issues_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/issues{/number}",
+   "pulls_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/pulls{/number}",
+   "milestones_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/milestones{/number}",
+   "notifications_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/notifications{?since,all,participating}",
+   "labels_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/labels{/name}",
+   "releases_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/releases{/id}",
+   "deployments_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/deployments",
+   "created_at": "2026-10-25T01:13:43Z",
+   "updated_at": "2026-12-02T11:56:20Z",
+   "pushed_at": "2026-12-15T08:09:38Z",
+   "git_url": "git://github.com/rtynbirf/global-video-platforms-registry.git",
+   "ssh_url": "git@github.com:rtynbirf/global-video-platforms-registry.git",
+   "clone_url": "https://github.com/rtynbirf/global-video-platforms-registry.git",
+   "svn_url": "https://github.com/rtynbirf/global-video-platforms-registry",
+   "homepage": "https://rtynbirf.github.io/#universe",
+   "size": 5948,
+   "stargazers_count": 0,
+   "watchers_count": 0,
+   "language": "Python",
+   "has_issues": true,
+   "has_projects": false,
+   "has_downloads": false,
+   "has_wiki": false,
+   "has_pages": false,
+   "has_discussions": false,
+   "forks_count": 0,
+   "mirror_url": null,
+   "archived": false,
+   "disabled": false,
+   "open_issues_count": 8,
+   "license": {
+    "key": "cc-by-4.0",
+    "name": "Creative Commons Attribution 4.0 International",
+    "spdx_id": "CC-BY-4.0",
+    "url": "https://api.github.com/licenses/cc-by-4.0",
+    "node_id": "MDc6TGljZW5zZTI1"
+   },
+   "allow_forking": true,
+   "is_template": false,
+   "web_commit_signoff_required": false,
+   "has_pull_requests": true,
+   "pull_request_creation_policy": "all",
+   "topics": [
+    "csv",
+    "dataset",
+    "open-data",
+    "pid1",
+    "python",
+    "registry",
+    "video-platforms"
+   ],
+   "visibility": "public",
+   "forks": 0,
+   "open_issues": 8,
+   "watchers": 0,
+   "default_branch": "main"
   },
   {
    "id": 1461752341,
@@ -5214,138 +5032,7 @@
    "forks": 0,
    "open_issues": 4,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
-  },
-  {
-   "id": 1432728856,
-   "node_id": "R_kgDOVWW1GA",
-   "name": "global-video-platforms-registry",
-   "full_name": "rtynbirf/global-video-platforms-registry",
-   "private": false,
-   "owner": {
-    "login": "rtynbirf",
-    "id": 119601232,
-    "node_id": "U_kgDOByD4UA",
-    "avatar_url": "https://avatars.githubusercontent.com/u/119601232?v=4",
-    "gravatar_id": "",
-    "url": "https://api.github.com/users/rtynbirf",
-    "html_url": "https://github.com/rtynbirf",
-    "followers_url": "https://api.github.com/users/rtynbirf/followers",
-    "following_url": "https://api.github.com/users/rtynbirf/following{/other_user}",
-    "gists_url": "https://api.github.com/users/rtynbirf/gists{/gist_id}",
-    "starred_url": "https://api.github.com/users/rtynbirf/starred{/owner}{/repo}",
-    "subscriptions_url": "https://api.github.com/users/rtynbirf/subscriptions",
-    "organizations_url": "https://api.github.com/users/rtynbirf/orgs",
-    "repos_url": "https://api.github.com/users/rtynbirf/repos",
-    "events_url": "https://api.github.com/users/rtynbirf/events{/privacy}",
-    "received_events_url": "https://api.github.com/users/rtynbirf/received_events",
-    "type": "User",
-    "user_view_type": "public",
-    "site_admin": false
-   },
-   "html_url": "https://github.com/rtynbirf/global-video-platforms-registry",
-   "description": "Верифицированный реестр 1071 видеоплатформ (1032 активных) — окт 2026. CSV/JSON/XLSX/PDF + методология + evidence",
-   "fork": false,
-   "url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry",
-   "forks_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/forks",
-   "keys_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/keys{/key_id}",
-   "collaborators_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/collaborators{/collaborator}",
-   "teams_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/teams",
-   "hooks_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/hooks",
-   "issue_events_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/issues/events{/number}",
-   "events_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/events",
-   "assignees_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/assignees{/user}",
-   "branches_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/branches{/branch}",
-   "tags_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/tags",
-   "blobs_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/git/blobs{/sha}",
-   "git_tags_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/git/tags{/sha}",
-   "git_refs_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/git/refs{/sha}",
-   "trees_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/git/trees{/sha}",
-   "statuses_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/statuses/{sha}",
-   "languages_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/languages",
-   "stargazers_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/stargazers",
-   "contributors_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/contributors",
-   "subscribers_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/subscribers",
-   "subscription_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/subscription",
-   "commits_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/commits{/sha}",
-   "git_commits_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/git/commits{/sha}",
-   "comments_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/comments{/number}",
-   "issue_comment_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/issues/comments{/number}",
-   "contents_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/contents/{+path}",
-   "compare_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/compare/{base}...{head}",
-   "merges_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/merges",
-   "archive_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/{archive_format}{/ref}",
-   "downloads_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/downloads",
-   "issues_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/issues{/number}",
-   "pulls_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/pulls{/number}",
-   "milestones_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/milestones{/number}",
-   "notifications_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/notifications{?since,all,participating}",
-   "labels_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/labels{/name}",
-   "releases_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/releases{/id}",
-   "deployments_url": "https://api.github.com/repos/rtynbirf/global-video-platforms-registry/deployments",
-   "created_at": "2026-10-25T01:13:43Z",
-   "updated_at": "2026-12-02T11:56:20Z",
-   "pushed_at": "2026-12-15T08:09:38Z",
-   "git_url": "git://github.com/rtynbirf/global-video-platforms-registry.git",
-   "ssh_url": "git@github.com:rtynbirf/global-video-platforms-registry.git",
-   "clone_url": "https://github.com/rtynbirf/global-video-platforms-registry.git",
-   "svn_url": "https://github.com/rtynbirf/global-video-platforms-registry",
-   "homepage": "https://rtynbirf.github.io/#universe",
-   "size": 5948,
-   "stargazers_count": 0,
-   "watchers_count": 0,
-   "language": "Python",
-   "has_issues": true,
-   "has_projects": false,
-   "has_downloads": false,
-   "has_wiki": false,
-   "has_pages": false,
-   "has_discussions": false,
-   "forks_count": 0,
-   "mirror_url": null,
-   "archived": false,
-   "disabled": false,
-   "open_issues_count": 8,
-   "license": {
-    "key": "cc-by-4.0",
-    "name": "Creative Commons Attribution 4.0 International",
-    "spdx_id": "CC-BY-4.0",
-    "url": "https://api.github.com/licenses/cc-by-4.0",
-    "node_id": "MDc6TGljZW5zZTI1"
-   },
-   "allow_forking": true,
-   "is_template": false,
-   "web_commit_signoff_required": false,
-   "has_pull_requests": true,
-   "pull_request_creation_policy": "all",
-   "topics": [
-    "csv",
-    "dataset",
-    "open-data",
-    "pid1",
-    "python",
-    "registry",
-    "video-platforms"
-   ],
-   "visibility": "public",
-   "forks": 0,
-   "open_issues": 8,
-   "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1453245280,
@@ -5459,14 +5146,7 @@
    "forks": 0,
    "open_issues": 7,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1465300166,
@@ -5584,14 +5264,7 @@
    "forks": 0,
    "open_issues": 3,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1453168644,
@@ -5707,14 +5380,7 @@
    "forks": 0,
    "open_issues": 6,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1462975662,
@@ -5829,14 +5495,7 @@
    "forks": 0,
    "open_issues": 7,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1453245138,
@@ -5951,14 +5610,7 @@
    "forks": 0,
    "open_issues": 2,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1459212260,
@@ -6074,14 +5726,7 @@
    "forks": 0,
    "open_issues": 7,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1453245903,
@@ -6195,14 +5840,7 @@
    "forks": 0,
    "open_issues": 2,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1456749903,
@@ -6321,14 +5959,7 @@
    "forks": 0,
    "open_issues": 8,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1464443907,
@@ -6443,14 +6074,7 @@
    "forks": 0,
    "open_issues": 3,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1397189519,
@@ -6566,14 +6190,7 @@
    "forks": 0,
    "open_issues": 3,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1442245965,
@@ -6690,14 +6307,7 @@
    "forks": 0,
    "open_issues": 7,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1453245736,
@@ -6811,14 +6421,7 @@
    "forks": 0,
    "open_issues": 4,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1455271839,
@@ -6939,14 +6542,7 @@
    "forks": 0,
    "open_issues": 5,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1441891406,
@@ -7062,14 +6658,7 @@
    "forks": 0,
    "open_issues": 4,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1460652209,
@@ -7184,14 +6773,7 @@
    "forks": 0,
    "open_issues": 2,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1448608313,
@@ -7305,136 +6887,7 @@
    "forks": 0,
    "open_issues": 5,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
-  },
-  {
-   "id": 1463996204,
-   "node_id": "R_kgDOV0LPLA",
-   "name": "assembly-protocol",
-   "full_name": "rtynbirf/assembly-protocol",
-   "private": false,
-   "owner": {
-    "login": "rtynbirf",
-    "id": 119601232,
-    "node_id": "U_kgDOByD4UA",
-    "avatar_url": "https://avatars.githubusercontent.com/u/119601232?v=4",
-    "gravatar_id": "",
-    "url": "https://api.github.com/users/rtynbirf",
-    "html_url": "https://github.com/rtynbirf",
-    "followers_url": "https://api.github.com/users/rtynbirf/followers",
-    "following_url": "https://api.github.com/users/rtynbirf/following{/other_user}",
-    "gists_url": "https://api.github.com/users/rtynbirf/gists{/gist_id}",
-    "starred_url": "https://api.github.com/users/rtynbirf/starred{/owner}{/repo}",
-    "subscriptions_url": "https://api.github.com/users/rtynbirf/subscriptions",
-    "organizations_url": "https://api.github.com/users/rtynbirf/orgs",
-    "repos_url": "https://api.github.com/users/rtynbirf/repos",
-    "events_url": "https://api.github.com/users/rtynbirf/events{/privacy}",
-    "received_events_url": "https://api.github.com/users/rtynbirf/received_events",
-    "type": "User",
-    "user_view_type": "public",
-    "site_admin": false
-   },
-   "html_url": "https://github.com/rtynbirf/assembly-protocol",
-   "description": "Верификация через исполнение: протокол сборки v7. Двое независимых исполнителей, шесть вердиктов, ЗАПЛАТ-6. Место второго исполнителя свободно.",
-   "fork": false,
-   "url": "https://api.github.com/repos/rtynbirf/assembly-protocol",
-   "forks_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/forks",
-   "keys_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/keys{/key_id}",
-   "collaborators_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/collaborators{/collaborator}",
-   "teams_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/teams",
-   "hooks_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/hooks",
-   "issue_events_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/issues/events{/number}",
-   "events_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/events",
-   "assignees_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/assignees{/user}",
-   "branches_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/branches{/branch}",
-   "tags_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/tags",
-   "blobs_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/git/blobs{/sha}",
-   "git_tags_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/git/tags{/sha}",
-   "git_refs_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/git/refs{/sha}",
-   "trees_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/git/trees{/sha}",
-   "statuses_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/statuses/{sha}",
-   "languages_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/languages",
-   "stargazers_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/stargazers",
-   "contributors_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/contributors",
-   "subscribers_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/subscribers",
-   "subscription_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/subscription",
-   "commits_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/commits{/sha}",
-   "git_commits_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/git/commits{/sha}",
-   "comments_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/comments{/number}",
-   "issue_comment_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/issues/comments{/number}",
-   "contents_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/contents/{+path}",
-   "compare_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/compare/{base}...{head}",
-   "merges_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/merges",
-   "archive_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/{archive_format}{/ref}",
-   "downloads_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/downloads",
-   "issues_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/issues{/number}",
-   "pulls_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/pulls{/number}",
-   "milestones_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/milestones{/number}",
-   "notifications_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/notifications{?since,all,participating}",
-   "labels_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/labels{/name}",
-   "releases_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/releases{/id}",
-   "deployments_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/deployments",
-   "created_at": "2026-11-19T10:32:38Z",
-   "updated_at": "2026-11-19T18:18:55Z",
-   "pushed_at": "2026-12-15T08:03:58Z",
-   "git_url": "git://github.com/rtynbirf/assembly-protocol.git",
-   "ssh_url": "git@github.com:rtynbirf/assembly-protocol.git",
-   "clone_url": "https://github.com/rtynbirf/assembly-protocol.git",
-   "svn_url": "https://github.com/rtynbirf/assembly-protocol",
-   "homepage": null,
-   "size": 2978,
-   "stargazers_count": 0,
-   "watchers_count": 0,
-   "language": "Python",
-   "has_issues": true,
-   "has_projects": false,
-   "has_downloads": false,
-   "has_wiki": false,
-   "has_pages": false,
-   "has_discussions": false,
-   "forks_count": 0,
-   "mirror_url": null,
-   "archived": false,
-   "disabled": false,
-   "open_issues_count": 4,
-   "license": {
-    "key": "mit",
-    "name": "MIT License",
-    "spdx_id": "MIT",
-    "url": "https://api.github.com/licenses/mit",
-    "node_id": "MDc6TGljZW5zZTEz"
-   },
-   "allow_forking": true,
-   "is_template": false,
-   "web_commit_signoff_required": false,
-   "has_pull_requests": true,
-   "pull_request_creation_policy": "all",
-   "topics": [
-    "build-automation",
-    "pid1",
-    "protocol",
-    "python",
-    "verification"
-   ],
-   "visibility": "public",
-   "forks": 0,
-   "open_issues": 4,
-   "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1427310280,
@@ -7550,14 +7003,122 @@
    "forks": 0,
    "open_issues": 2,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
+  },
+  {
+   "id": 1463996204,
+   "node_id": "R_kgDOV0LPLA",
+   "name": "assembly-protocol",
+   "full_name": "rtynbirf/assembly-protocol",
+   "private": false,
+   "owner": {
+    "login": "rtynbirf",
+    "id": 119601232,
+    "node_id": "U_kgDOByD4UA",
+    "avatar_url": "https://avatars.githubusercontent.com/u/119601232?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/rtynbirf",
+    "html_url": "https://github.com/rtynbirf",
+    "followers_url": "https://api.github.com/users/rtynbirf/followers",
+    "following_url": "https://api.github.com/users/rtynbirf/following{/other_user}",
+    "gists_url": "https://api.github.com/users/rtynbirf/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/rtynbirf/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/rtynbirf/subscriptions",
+    "organizations_url": "https://api.github.com/users/rtynbirf/orgs",
+    "repos_url": "https://api.github.com/users/rtynbirf/repos",
+    "events_url": "https://api.github.com/users/rtynbirf/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/rtynbirf/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "html_url": "https://github.com/rtynbirf/assembly-protocol",
+   "description": "Верификация через исполнение: протокол сборки v7. Двое независимых исполнителей, шесть вердиктов, ЗАПЛАТ-6. Место второго исполнителя свободно.",
+   "fork": false,
+   "url": "https://api.github.com/repos/rtynbirf/assembly-protocol",
+   "forks_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/forks",
+   "keys_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/keys{/key_id}",
+   "collaborators_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/collaborators{/collaborator}",
+   "teams_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/teams",
+   "hooks_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/hooks",
+   "issue_events_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/issues/events{/number}",
+   "events_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/events",
+   "assignees_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/assignees{/user}",
+   "branches_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/branches{/branch}",
+   "tags_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/tags",
+   "blobs_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/git/blobs{/sha}",
+   "git_tags_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/git/tags{/sha}",
+   "git_refs_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/git/refs{/sha}",
+   "trees_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/git/trees{/sha}",
+   "statuses_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/statuses/{sha}",
+   "languages_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/languages",
+   "stargazers_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/stargazers",
+   "contributors_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/contributors",
+   "subscribers_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/subscribers",
+   "subscription_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/subscription",
+   "commits_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/commits{/sha}",
+   "git_commits_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/git/commits{/sha}",
+   "comments_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/comments{/number}",
+   "issue_comment_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/issues/comments{/number}",
+   "contents_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/contents/{+path}",
+   "compare_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/compare/{base}...{head}",
+   "merges_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/merges",
+   "archive_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/{archive_format}{/ref}",
+   "downloads_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/downloads",
+   "issues_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/issues{/number}",
+   "pulls_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/pulls{/number}",
+   "milestones_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/milestones{/number}",
+   "notifications_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/notifications{?since,all,participating}",
+   "labels_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/labels{/name}",
+   "releases_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/releases{/id}",
+   "deployments_url": "https://api.github.com/repos/rtynbirf/assembly-protocol/deployments",
+   "created_at": "2026-11-19T10:32:38Z",
+   "updated_at": "2026-11-19T18:18:55Z",
+   "pushed_at": "2026-12-15T08:03:58Z",
+   "git_url": "git://github.com/rtynbirf/assembly-protocol.git",
+   "ssh_url": "git@github.com:rtynbirf/assembly-protocol.git",
+   "clone_url": "https://github.com/rtynbirf/assembly-protocol.git",
+   "svn_url": "https://github.com/rtynbirf/assembly-protocol",
+   "homepage": null,
+   "size": 2978,
+   "stargazers_count": 0,
+   "watchers_count": 0,
+   "language": "Python",
+   "has_issues": true,
+   "has_projects": false,
+   "has_downloads": false,
+   "has_wiki": false,
+   "has_pages": false,
+   "has_discussions": false,
+   "forks_count": 0,
+   "mirror_url": null,
+   "archived": false,
+   "disabled": false,
+   "open_issues_count": 4,
+   "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "spdx_id": "MIT",
+    "url": "https://api.github.com/licenses/mit",
+    "node_id": "MDc6TGljZW5zZTEz"
+   },
+   "allow_forking": true,
+   "is_template": false,
+   "web_commit_signoff_required": false,
+   "has_pull_requests": true,
+   "pull_request_creation_policy": "all",
+   "topics": [
+    "build-automation",
+    "pid1",
+    "protocol",
+    "python",
+    "verification"
+   ],
+   "visibility": "public",
+   "forks": 0,
+   "open_issues": 4,
+   "watchers": 0,
+   "default_branch": "main"
   },
   {
    "id": 1448651769,
@@ -7673,14 +7234,7 @@
    "forks": 0,
    "open_issues": 3,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1437108203,
@@ -7796,14 +7350,7 @@
    "forks": 0,
    "open_issues": 6,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1465764904,
@@ -7918,14 +7465,7 @@
    "forks": 0,
    "open_issues": 4,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1452551371,
@@ -8041,14 +7581,7 @@
    "forks": 0,
    "open_issues": 3,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1463073188,
@@ -8163,14 +7696,7 @@
    "forks": 0,
    "open_issues": 6,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1446090014,
@@ -8286,14 +7812,7 @@
    "forks": 0,
    "open_issues": 4,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1452998798,
@@ -8409,14 +7928,7 @@
    "forks": 0,
    "open_issues": 4,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1452385886,
@@ -8532,14 +8044,7 @@
    "forks": 0,
    "open_issues": 3,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1446181073,
@@ -8654,14 +8159,7 @@
    "forks": 0,
    "open_issues": 3,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1448727310,
@@ -8777,14 +8275,125 @@
    "forks": 0,
    "open_issues": 3,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
+  },
+  {
+   "id": 1452316591,
+   "node_id": "R_kgDOVpCXrw",
+   "name": "uace-polymat",
+   "full_name": "rtynbirf/uace-polymat",
+   "private": false,
+   "owner": {
+    "login": "rtynbirf",
+    "id": 119601232,
+    "node_id": "U_kgDOByD4UA",
+    "avatar_url": "https://avatars.githubusercontent.com/u/119601232?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/rtynbirf",
+    "html_url": "https://github.com/rtynbirf",
+    "followers_url": "https://api.github.com/users/rtynbirf/followers",
+    "following_url": "https://api.github.com/users/rtynbirf/following{/other_user}",
+    "gists_url": "https://api.github.com/users/rtynbirf/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/rtynbirf/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/rtynbirf/subscriptions",
+    "organizations_url": "https://api.github.com/users/rtynbirf/orgs",
+    "repos_url": "https://api.github.com/users/rtynbirf/repos",
+    "events_url": "https://api.github.com/users/rtynbirf/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/rtynbirf/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "html_url": "https://github.com/rtynbirf/uace-polymat",
+   "description": "UACE x PML — POLYMAT UNIFIED userscripts + Cookie Vault MV3 extension. 0 network. Machine-verified releases.",
+   "fork": false,
+   "url": "https://api.github.com/repos/rtynbirf/uace-polymat",
+   "forks_url": "https://api.github.com/repos/rtynbirf/uace-polymat/forks",
+   "keys_url": "https://api.github.com/repos/rtynbirf/uace-polymat/keys{/key_id}",
+   "collaborators_url": "https://api.github.com/repos/rtynbirf/uace-polymat/collaborators{/collaborator}",
+   "teams_url": "https://api.github.com/repos/rtynbirf/uace-polymat/teams",
+   "hooks_url": "https://api.github.com/repos/rtynbirf/uace-polymat/hooks",
+   "issue_events_url": "https://api.github.com/repos/rtynbirf/uace-polymat/issues/events{/number}",
+   "events_url": "https://api.github.com/repos/rtynbirf/uace-polymat/events",
+   "assignees_url": "https://api.github.com/repos/rtynbirf/uace-polymat/assignees{/user}",
+   "branches_url": "https://api.github.com/repos/rtynbirf/uace-polymat/branches{/branch}",
+   "tags_url": "https://api.github.com/repos/rtynbirf/uace-polymat/tags",
+   "blobs_url": "https://api.github.com/repos/rtynbirf/uace-polymat/git/blobs{/sha}",
+   "git_tags_url": "https://api.github.com/repos/rtynbirf/uace-polymat/git/tags{/sha}",
+   "git_refs_url": "https://api.github.com/repos/rtynbirf/uace-polymat/git/refs{/sha}",
+   "trees_url": "https://api.github.com/repos/rtynbirf/uace-polymat/git/trees{/sha}",
+   "statuses_url": "https://api.github.com/repos/rtynbirf/uace-polymat/statuses/{sha}",
+   "languages_url": "https://api.github.com/repos/rtynbirf/uace-polymat/languages",
+   "stargazers_url": "https://api.github.com/repos/rtynbirf/uace-polymat/stargazers",
+   "contributors_url": "https://api.github.com/repos/rtynbirf/uace-polymat/contributors",
+   "subscribers_url": "https://api.github.com/repos/rtynbirf/uace-polymat/subscribers",
+   "subscription_url": "https://api.github.com/repos/rtynbirf/uace-polymat/subscription",
+   "commits_url": "https://api.github.com/repos/rtynbirf/uace-polymat/commits{/sha}",
+   "git_commits_url": "https://api.github.com/repos/rtynbirf/uace-polymat/git/commits{/sha}",
+   "comments_url": "https://api.github.com/repos/rtynbirf/uace-polymat/comments{/number}",
+   "issue_comment_url": "https://api.github.com/repos/rtynbirf/uace-polymat/issues/comments{/number}",
+   "contents_url": "https://api.github.com/repos/rtynbirf/uace-polymat/contents/{+path}",
+   "compare_url": "https://api.github.com/repos/rtynbirf/uace-polymat/compare/{base}...{head}",
+   "merges_url": "https://api.github.com/repos/rtynbirf/uace-polymat/merges",
+   "archive_url": "https://api.github.com/repos/rtynbirf/uace-polymat/{archive_format}{/ref}",
+   "downloads_url": "https://api.github.com/repos/rtynbirf/uace-polymat/downloads",
+   "issues_url": "https://api.github.com/repos/rtynbirf/uace-polymat/issues{/number}",
+   "pulls_url": "https://api.github.com/repos/rtynbirf/uace-polymat/pulls{/number}",
+   "milestones_url": "https://api.github.com/repos/rtynbirf/uace-polymat/milestones{/number}",
+   "notifications_url": "https://api.github.com/repos/rtynbirf/uace-polymat/notifications{?since,all,participating}",
+   "labels_url": "https://api.github.com/repos/rtynbirf/uace-polymat/labels{/name}",
+   "releases_url": "https://api.github.com/repos/rtynbirf/uace-polymat/releases{/id}",
+   "deployments_url": "https://api.github.com/repos/rtynbirf/uace-polymat/deployments",
+   "created_at": "2026-11-10T07:01:34Z",
+   "updated_at": "2026-12-02T11:56:19Z",
+   "pushed_at": "2026-12-15T07:55:46Z",
+   "git_url": "git://github.com/rtynbirf/uace-polymat.git",
+   "ssh_url": "git@github.com:rtynbirf/uace-polymat.git",
+   "clone_url": "https://github.com/rtynbirf/uace-polymat.git",
+   "svn_url": "https://github.com/rtynbirf/uace-polymat",
+   "homepage": "https://rtynbirf.github.io/uace-polymat/",
+   "size": 2248,
+   "stargazers_count": 0,
+   "watchers_count": 0,
+   "language": "JavaScript",
+   "has_issues": true,
+   "has_projects": false,
+   "has_downloads": false,
+   "has_wiki": false,
+   "has_pages": true,
+   "has_discussions": false,
+   "forks_count": 0,
+   "mirror_url": null,
+   "archived": false,
+   "disabled": false,
+   "open_issues_count": 6,
+   "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "spdx_id": "MIT",
+    "url": "https://api.github.com/licenses/mit",
+    "node_id": "MDc6TGljZW5zZTEz"
+   },
+   "allow_forking": true,
+   "is_template": false,
+   "web_commit_signoff_required": false,
+   "has_pull_requests": true,
+   "pull_request_creation_policy": "all",
+   "topics": [
+    "chrome-extension",
+    "cookies",
+    "javascript",
+    "mv3",
+    "pid1",
+    "privacy",
+    "uace",
+    "userscript"
+   ],
+   "visibility": "public",
+   "forks": 0,
+   "open_issues": 6,
+   "watchers": 0,
+   "default_branch": "main"
   },
   {
    "id": 1467685710,
@@ -8905,139 +8514,7 @@
    "forks": 0,
    "open_issues": 3,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
-  },
-  {
-   "id": 1452316591,
-   "node_id": "R_kgDOVpCXrw",
-   "name": "uace-polymat",
-   "full_name": "rtynbirf/uace-polymat",
-   "private": false,
-   "owner": {
-    "login": "rtynbirf",
-    "id": 119601232,
-    "node_id": "U_kgDOByD4UA",
-    "avatar_url": "https://avatars.githubusercontent.com/u/119601232?v=4",
-    "gravatar_id": "",
-    "url": "https://api.github.com/users/rtynbirf",
-    "html_url": "https://github.com/rtynbirf",
-    "followers_url": "https://api.github.com/users/rtynbirf/followers",
-    "following_url": "https://api.github.com/users/rtynbirf/following{/other_user}",
-    "gists_url": "https://api.github.com/users/rtynbirf/gists{/gist_id}",
-    "starred_url": "https://api.github.com/users/rtynbirf/starred{/owner}{/repo}",
-    "subscriptions_url": "https://api.github.com/users/rtynbirf/subscriptions",
-    "organizations_url": "https://api.github.com/users/rtynbirf/orgs",
-    "repos_url": "https://api.github.com/users/rtynbirf/repos",
-    "events_url": "https://api.github.com/users/rtynbirf/events{/privacy}",
-    "received_events_url": "https://api.github.com/users/rtynbirf/received_events",
-    "type": "User",
-    "user_view_type": "public",
-    "site_admin": false
-   },
-   "html_url": "https://github.com/rtynbirf/uace-polymat",
-   "description": "UACE x PML — POLYMAT UNIFIED userscripts + Cookie Vault MV3 extension. 0 network. Machine-verified releases.",
-   "fork": false,
-   "url": "https://api.github.com/repos/rtynbirf/uace-polymat",
-   "forks_url": "https://api.github.com/repos/rtynbirf/uace-polymat/forks",
-   "keys_url": "https://api.github.com/repos/rtynbirf/uace-polymat/keys{/key_id}",
-   "collaborators_url": "https://api.github.com/repos/rtynbirf/uace-polymat/collaborators{/collaborator}",
-   "teams_url": "https://api.github.com/repos/rtynbirf/uace-polymat/teams",
-   "hooks_url": "https://api.github.com/repos/rtynbirf/uace-polymat/hooks",
-   "issue_events_url": "https://api.github.com/repos/rtynbirf/uace-polymat/issues/events{/number}",
-   "events_url": "https://api.github.com/repos/rtynbirf/uace-polymat/events",
-   "assignees_url": "https://api.github.com/repos/rtynbirf/uace-polymat/assignees{/user}",
-   "branches_url": "https://api.github.com/repos/rtynbirf/uace-polymat/branches{/branch}",
-   "tags_url": "https://api.github.com/repos/rtynbirf/uace-polymat/tags",
-   "blobs_url": "https://api.github.com/repos/rtynbirf/uace-polymat/git/blobs{/sha}",
-   "git_tags_url": "https://api.github.com/repos/rtynbirf/uace-polymat/git/tags{/sha}",
-   "git_refs_url": "https://api.github.com/repos/rtynbirf/uace-polymat/git/refs{/sha}",
-   "trees_url": "https://api.github.com/repos/rtynbirf/uace-polymat/git/trees{/sha}",
-   "statuses_url": "https://api.github.com/repos/rtynbirf/uace-polymat/statuses/{sha}",
-   "languages_url": "https://api.github.com/repos/rtynbirf/uace-polymat/languages",
-   "stargazers_url": "https://api.github.com/repos/rtynbirf/uace-polymat/stargazers",
-   "contributors_url": "https://api.github.com/repos/rtynbirf/uace-polymat/contributors",
-   "subscribers_url": "https://api.github.com/repos/rtynbirf/uace-polymat/subscribers",
-   "subscription_url": "https://api.github.com/repos/rtynbirf/uace-polymat/subscription",
-   "commits_url": "https://api.github.com/repos/rtynbirf/uace-polymat/commits{/sha}",
-   "git_commits_url": "https://api.github.com/repos/rtynbirf/uace-polymat/git/commits{/sha}",
-   "comments_url": "https://api.github.com/repos/rtynbirf/uace-polymat/comments{/number}",
-   "issue_comment_url": "https://api.github.com/repos/rtynbirf/uace-polymat/issues/comments{/number}",
-   "contents_url": "https://api.github.com/repos/rtynbirf/uace-polymat/contents/{+path}",
-   "compare_url": "https://api.github.com/repos/rtynbirf/uace-polymat/compare/{base}...{head}",
-   "merges_url": "https://api.github.com/repos/rtynbirf/uace-polymat/merges",
-   "archive_url": "https://api.github.com/repos/rtynbirf/uace-polymat/{archive_format}{/ref}",
-   "downloads_url": "https://api.github.com/repos/rtynbirf/uace-polymat/downloads",
-   "issues_url": "https://api.github.com/repos/rtynbirf/uace-polymat/issues{/number}",
-   "pulls_url": "https://api.github.com/repos/rtynbirf/uace-polymat/pulls{/number}",
-   "milestones_url": "https://api.github.com/repos/rtynbirf/uace-polymat/milestones{/number}",
-   "notifications_url": "https://api.github.com/repos/rtynbirf/uace-polymat/notifications{?since,all,participating}",
-   "labels_url": "https://api.github.com/repos/rtynbirf/uace-polymat/labels{/name}",
-   "releases_url": "https://api.github.com/repos/rtynbirf/uace-polymat/releases{/id}",
-   "deployments_url": "https://api.github.com/repos/rtynbirf/uace-polymat/deployments",
-   "created_at": "2026-11-10T07:01:34Z",
-   "updated_at": "2026-12-02T11:56:19Z",
-   "pushed_at": "2026-12-15T07:55:46Z",
-   "git_url": "git://github.com/rtynbirf/uace-polymat.git",
-   "ssh_url": "git@github.com:rtynbirf/uace-polymat.git",
-   "clone_url": "https://github.com/rtynbirf/uace-polymat.git",
-   "svn_url": "https://github.com/rtynbirf/uace-polymat",
-   "homepage": "https://rtynbirf.github.io/uace-polymat/",
-   "size": 2248,
-   "stargazers_count": 0,
-   "watchers_count": 0,
-   "language": "JavaScript",
-   "has_issues": true,
-   "has_projects": false,
-   "has_downloads": false,
-   "has_wiki": false,
-   "has_pages": true,
-   "has_discussions": false,
-   "forks_count": 0,
-   "mirror_url": null,
-   "archived": false,
-   "disabled": false,
-   "open_issues_count": 6,
-   "license": {
-    "key": "mit",
-    "name": "MIT License",
-    "spdx_id": "MIT",
-    "url": "https://api.github.com/licenses/mit",
-    "node_id": "MDc6TGljZW5zZTEz"
-   },
-   "allow_forking": true,
-   "is_template": false,
-   "web_commit_signoff_required": false,
-   "has_pull_requests": true,
-   "pull_request_creation_policy": "all",
-   "topics": [
-    "chrome-extension",
-    "cookies",
-    "javascript",
-    "mv3",
-    "pid1",
-    "privacy",
-    "uace",
-    "userscript"
-   ],
-   "visibility": "public",
-   "forks": 0,
-   "open_issues": 6,
-   "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1449723482,
@@ -9157,14 +8634,7 @@
    "forks": 0,
    "open_issues": 4,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1445776886,
@@ -9279,14 +8749,7 @@
    "forks": 0,
    "open_issues": 6,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1452652172,
@@ -9400,14 +8863,7 @@
    "forks": 0,
    "open_issues": 18,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1446212873,
@@ -9523,14 +8979,7 @@
    "forks": 0,
    "open_issues": 3,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1452663393,
@@ -9647,14 +9096,7 @@
    "forks": 0,
    "open_issues": 4,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1445657459,
@@ -9768,14 +9210,7 @@
    "forks": 0,
    "open_issues": 6,
    "watchers": 1,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1445718866,
@@ -9893,14 +9328,7 @@
    "forks": 0,
    "open_issues": 4,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1440235180,
@@ -10016,14 +9444,7 @@
    "forks": 0,
    "open_issues": 4,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1459080688,
@@ -10146,14 +9567,122 @@
    "forks": 0,
    "open_issues": 8,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
+  },
+  {
+   "id": 1453004953,
+   "node_id": "R_kgDOVpsYmQ",
+   "name": "linguistic-code",
+   "full_name": "rtynbirf/linguistic-code",
+   "private": false,
+   "owner": {
+    "login": "rtynbirf",
+    "id": 119601232,
+    "node_id": "U_kgDOByD4UA",
+    "avatar_url": "https://avatars.githubusercontent.com/u/119601232?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/rtynbirf",
+    "html_url": "https://github.com/rtynbirf",
+    "followers_url": "https://api.github.com/users/rtynbirf/followers",
+    "following_url": "https://api.github.com/users/rtynbirf/following{/other_user}",
+    "gists_url": "https://api.github.com/users/rtynbirf/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/rtynbirf/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/rtynbirf/subscriptions",
+    "organizations_url": "https://api.github.com/users/rtynbirf/orgs",
+    "repos_url": "https://api.github.com/users/rtynbirf/repos",
+    "events_url": "https://api.github.com/users/rtynbirf/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/rtynbirf/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "html_url": "https://github.com/rtynbirf/linguistic-code",
+   "description": "Самодостаточный философский артефакт о языке, теле и опыте. δ requires body.",
+   "fork": false,
+   "url": "https://api.github.com/repos/rtynbirf/linguistic-code",
+   "forks_url": "https://api.github.com/repos/rtynbirf/linguistic-code/forks",
+   "keys_url": "https://api.github.com/repos/rtynbirf/linguistic-code/keys{/key_id}",
+   "collaborators_url": "https://api.github.com/repos/rtynbirf/linguistic-code/collaborators{/collaborator}",
+   "teams_url": "https://api.github.com/repos/rtynbirf/linguistic-code/teams",
+   "hooks_url": "https://api.github.com/repos/rtynbirf/linguistic-code/hooks",
+   "issue_events_url": "https://api.github.com/repos/rtynbirf/linguistic-code/issues/events{/number}",
+   "events_url": "https://api.github.com/repos/rtynbirf/linguistic-code/events",
+   "assignees_url": "https://api.github.com/repos/rtynbirf/linguistic-code/assignees{/user}",
+   "branches_url": "https://api.github.com/repos/rtynbirf/linguistic-code/branches{/branch}",
+   "tags_url": "https://api.github.com/repos/rtynbirf/linguistic-code/tags",
+   "blobs_url": "https://api.github.com/repos/rtynbirf/linguistic-code/git/blobs{/sha}",
+   "git_tags_url": "https://api.github.com/repos/rtynbirf/linguistic-code/git/tags{/sha}",
+   "git_refs_url": "https://api.github.com/repos/rtynbirf/linguistic-code/git/refs{/sha}",
+   "trees_url": "https://api.github.com/repos/rtynbirf/linguistic-code/git/trees{/sha}",
+   "statuses_url": "https://api.github.com/repos/rtynbirf/linguistic-code/statuses/{sha}",
+   "languages_url": "https://api.github.com/repos/rtynbirf/linguistic-code/languages",
+   "stargazers_url": "https://api.github.com/repos/rtynbirf/linguistic-code/stargazers",
+   "contributors_url": "https://api.github.com/repos/rtynbirf/linguistic-code/contributors",
+   "subscribers_url": "https://api.github.com/repos/rtynbirf/linguistic-code/subscribers",
+   "subscription_url": "https://api.github.com/repos/rtynbirf/linguistic-code/subscription",
+   "commits_url": "https://api.github.com/repos/rtynbirf/linguistic-code/commits{/sha}",
+   "git_commits_url": "https://api.github.com/repos/rtynbirf/linguistic-code/git/commits{/sha}",
+   "comments_url": "https://api.github.com/repos/rtynbirf/linguistic-code/comments{/number}",
+   "issue_comment_url": "https://api.github.com/repos/rtynbirf/linguistic-code/issues/comments{/number}",
+   "contents_url": "https://api.github.com/repos/rtynbirf/linguistic-code/contents/{+path}",
+   "compare_url": "https://api.github.com/repos/rtynbirf/linguistic-code/compare/{base}...{head}",
+   "merges_url": "https://api.github.com/repos/rtynbirf/linguistic-code/merges",
+   "archive_url": "https://api.github.com/repos/rtynbirf/linguistic-code/{archive_format}{/ref}",
+   "downloads_url": "https://api.github.com/repos/rtynbirf/linguistic-code/downloads",
+   "issues_url": "https://api.github.com/repos/rtynbirf/linguistic-code/issues{/number}",
+   "pulls_url": "https://api.github.com/repos/rtynbirf/linguistic-code/pulls{/number}",
+   "milestones_url": "https://api.github.com/repos/rtynbirf/linguistic-code/milestones{/number}",
+   "notifications_url": "https://api.github.com/repos/rtynbirf/linguistic-code/notifications{?since,all,participating}",
+   "labels_url": "https://api.github.com/repos/rtynbirf/linguistic-code/labels{/name}",
+   "releases_url": "https://api.github.com/repos/rtynbirf/linguistic-code/releases{/id}",
+   "deployments_url": "https://api.github.com/repos/rtynbirf/linguistic-code/deployments",
+   "created_at": "2026-11-10T17:52:58Z",
+   "updated_at": "2026-12-03T08:07:47Z",
+   "pushed_at": "2026-12-15T07:44:13Z",
+   "git_url": "git://github.com/rtynbirf/linguistic-code.git",
+   "ssh_url": "git@github.com:rtynbirf/linguistic-code.git",
+   "clone_url": "https://github.com/rtynbirf/linguistic-code.git",
+   "svn_url": "https://github.com/rtynbirf/linguistic-code",
+   "homepage": null,
+   "size": 2502,
+   "stargazers_count": 0,
+   "watchers_count": 0,
+   "language": "Python",
+   "has_issues": true,
+   "has_projects": false,
+   "has_downloads": false,
+   "has_wiki": false,
+   "has_pages": false,
+   "has_discussions": false,
+   "forks_count": 0,
+   "mirror_url": null,
+   "archived": false,
+   "disabled": false,
+   "open_issues_count": 4,
+   "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "spdx_id": "MIT",
+    "url": "https://api.github.com/licenses/mit",
+    "node_id": "MDc6TGljZW5zZTEz"
+   },
+   "allow_forking": true,
+   "is_template": false,
+   "web_commit_signoff_required": false,
+   "has_pull_requests": true,
+   "pull_request_creation_policy": "all",
+   "topics": [
+    "language",
+    "manifesto",
+    "philosophy",
+    "pid1",
+    "python"
+   ],
+   "visibility": "public",
+   "forks": 0,
+   "open_issues": 4,
+   "watchers": 0,
+   "default_branch": "main"
   },
   {
    "id": 1477530501,
@@ -10269,136 +9798,7 @@
    "forks": 0,
    "open_issues": 1,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
-  },
-  {
-   "id": 1453004953,
-   "node_id": "R_kgDOVpsYmQ",
-   "name": "linguistic-code",
-   "full_name": "rtynbirf/linguistic-code",
-   "private": false,
-   "owner": {
-    "login": "rtynbirf",
-    "id": 119601232,
-    "node_id": "U_kgDOByD4UA",
-    "avatar_url": "https://avatars.githubusercontent.com/u/119601232?v=4",
-    "gravatar_id": "",
-    "url": "https://api.github.com/users/rtynbirf",
-    "html_url": "https://github.com/rtynbirf",
-    "followers_url": "https://api.github.com/users/rtynbirf/followers",
-    "following_url": "https://api.github.com/users/rtynbirf/following{/other_user}",
-    "gists_url": "https://api.github.com/users/rtynbirf/gists{/gist_id}",
-    "starred_url": "https://api.github.com/users/rtynbirf/starred{/owner}{/repo}",
-    "subscriptions_url": "https://api.github.com/users/rtynbirf/subscriptions",
-    "organizations_url": "https://api.github.com/users/rtynbirf/orgs",
-    "repos_url": "https://api.github.com/users/rtynbirf/repos",
-    "events_url": "https://api.github.com/users/rtynbirf/events{/privacy}",
-    "received_events_url": "https://api.github.com/users/rtynbirf/received_events",
-    "type": "User",
-    "user_view_type": "public",
-    "site_admin": false
-   },
-   "html_url": "https://github.com/rtynbirf/linguistic-code",
-   "description": "Самодостаточный философский артефакт о языке, теле и опыте. δ requires body.",
-   "fork": false,
-   "url": "https://api.github.com/repos/rtynbirf/linguistic-code",
-   "forks_url": "https://api.github.com/repos/rtynbirf/linguistic-code/forks",
-   "keys_url": "https://api.github.com/repos/rtynbirf/linguistic-code/keys{/key_id}",
-   "collaborators_url": "https://api.github.com/repos/rtynbirf/linguistic-code/collaborators{/collaborator}",
-   "teams_url": "https://api.github.com/repos/rtynbirf/linguistic-code/teams",
-   "hooks_url": "https://api.github.com/repos/rtynbirf/linguistic-code/hooks",
-   "issue_events_url": "https://api.github.com/repos/rtynbirf/linguistic-code/issues/events{/number}",
-   "events_url": "https://api.github.com/repos/rtynbirf/linguistic-code/events",
-   "assignees_url": "https://api.github.com/repos/rtynbirf/linguistic-code/assignees{/user}",
-   "branches_url": "https://api.github.com/repos/rtynbirf/linguistic-code/branches{/branch}",
-   "tags_url": "https://api.github.com/repos/rtynbirf/linguistic-code/tags",
-   "blobs_url": "https://api.github.com/repos/rtynbirf/linguistic-code/git/blobs{/sha}",
-   "git_tags_url": "https://api.github.com/repos/rtynbirf/linguistic-code/git/tags{/sha}",
-   "git_refs_url": "https://api.github.com/repos/rtynbirf/linguistic-code/git/refs{/sha}",
-   "trees_url": "https://api.github.com/repos/rtynbirf/linguistic-code/git/trees{/sha}",
-   "statuses_url": "https://api.github.com/repos/rtynbirf/linguistic-code/statuses/{sha}",
-   "languages_url": "https://api.github.com/repos/rtynbirf/linguistic-code/languages",
-   "stargazers_url": "https://api.github.com/repos/rtynbirf/linguistic-code/stargazers",
-   "contributors_url": "https://api.github.com/repos/rtynbirf/linguistic-code/contributors",
-   "subscribers_url": "https://api.github.com/repos/rtynbirf/linguistic-code/subscribers",
-   "subscription_url": "https://api.github.com/repos/rtynbirf/linguistic-code/subscription",
-   "commits_url": "https://api.github.com/repos/rtynbirf/linguistic-code/commits{/sha}",
-   "git_commits_url": "https://api.github.com/repos/rtynbirf/linguistic-code/git/commits{/sha}",
-   "comments_url": "https://api.github.com/repos/rtynbirf/linguistic-code/comments{/number}",
-   "issue_comment_url": "https://api.github.com/repos/rtynbirf/linguistic-code/issues/comments{/number}",
-   "contents_url": "https://api.github.com/repos/rtynbirf/linguistic-code/contents/{+path}",
-   "compare_url": "https://api.github.com/repos/rtynbirf/linguistic-code/compare/{base}...{head}",
-   "merges_url": "https://api.github.com/repos/rtynbirf/linguistic-code/merges",
-   "archive_url": "https://api.github.com/repos/rtynbirf/linguistic-code/{archive_format}{/ref}",
-   "downloads_url": "https://api.github.com/repos/rtynbirf/linguistic-code/downloads",
-   "issues_url": "https://api.github.com/repos/rtynbirf/linguistic-code/issues{/number}",
-   "pulls_url": "https://api.github.com/repos/rtynbirf/linguistic-code/pulls{/number}",
-   "milestones_url": "https://api.github.com/repos/rtynbirf/linguistic-code/milestones{/number}",
-   "notifications_url": "https://api.github.com/repos/rtynbirf/linguistic-code/notifications{?since,all,participating}",
-   "labels_url": "https://api.github.com/repos/rtynbirf/linguistic-code/labels{/name}",
-   "releases_url": "https://api.github.com/repos/rtynbirf/linguistic-code/releases{/id}",
-   "deployments_url": "https://api.github.com/repos/rtynbirf/linguistic-code/deployments",
-   "created_at": "2026-11-10T17:52:58Z",
-   "updated_at": "2026-12-03T08:07:47Z",
-   "pushed_at": "2026-12-15T07:44:13Z",
-   "git_url": "git://github.com/rtynbirf/linguistic-code.git",
-   "ssh_url": "git@github.com:rtynbirf/linguistic-code.git",
-   "clone_url": "https://github.com/rtynbirf/linguistic-code.git",
-   "svn_url": "https://github.com/rtynbirf/linguistic-code",
-   "homepage": null,
-   "size": 2502,
-   "stargazers_count": 0,
-   "watchers_count": 0,
-   "language": "Python",
-   "has_issues": true,
-   "has_projects": false,
-   "has_downloads": false,
-   "has_wiki": false,
-   "has_pages": false,
-   "has_discussions": false,
-   "forks_count": 0,
-   "mirror_url": null,
-   "archived": false,
-   "disabled": false,
-   "open_issues_count": 4,
-   "license": {
-    "key": "mit",
-    "name": "MIT License",
-    "spdx_id": "MIT",
-    "url": "https://api.github.com/licenses/mit",
-    "node_id": "MDc6TGljZW5zZTEz"
-   },
-   "allow_forking": true,
-   "is_template": false,
-   "web_commit_signoff_required": false,
-   "has_pull_requests": true,
-   "pull_request_creation_policy": "all",
-   "topics": [
-    "language",
-    "manifesto",
-    "philosophy",
-    "pid1",
-    "python"
-   ],
-   "visibility": "public",
-   "forks": 0,
-   "open_issues": 4,
-   "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1437667005,
@@ -10515,14 +9915,7 @@
    "forks": 0,
    "open_issues": 3,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1471869454,
@@ -10638,14 +10031,7 @@
    "forks": 0,
    "open_issues": 4,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1479301290,
@@ -10761,14 +10147,7 @@
    "forks": 0,
    "open_issues": 1,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1479393203,
@@ -10884,14 +10263,7 @@
    "forks": 0,
    "open_issues": 2,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1480973590,
@@ -11009,14 +10381,7 @@
    "forks": 0,
    "open_issues": 3,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1477935964,
@@ -11132,14 +10497,7 @@
    "forks": 0,
    "open_issues": 6,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   },
   {
    "id": 1475901662,
@@ -11260,14 +10618,7 @@
    "forks": 0,
    "open_issues": 4,
    "watchers": 0,
-   "default_branch": "main",
-   "permissions": {
-    "admin": true,
-    "maintain": true,
-    "push": true,
-    "triage": true,
-    "pull": true
-   }
+   "default_branch": "main"
   }
  ]
 }
