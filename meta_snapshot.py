@@ -165,10 +165,17 @@ def expected_markers(data) -> dict:
     return {k: str(data[k]) for k in TOTALS if data.get(k) is not None}
 
 
-def cmd_snapshot(root: Path, login: str, source=None) -> int:
+def cmd_snapshot(root: Path, login: str, source=None, capture_out=None) -> int:
     profile, repos, note = load_universe(root, login, source)
     data = compute(profile, repos)
     generated = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    if capture_out:
+        # улика: ровно то, что вернул источник при сборке карты (map+capture ездят вместе;
+        # CI-гейт drift --source <capture> детерминирован и ловит подделку карты)
+        (root / capture_out).write_text(
+            json.dumps({"captured_at": generated, "profile": profile, "repos": repos},
+                       ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print("Захват записан: %s" % capture_out)
     write_map(root, data, generated, note)
     print("Карта собрана: %s (MAP.md + map.json)" % root)
     print("Сборка %s | репо %s | звёзд %s | форков %s | языков %s | пушей за 30д %s"
@@ -245,13 +252,15 @@ def main():
     ap.add_argument("--root", default=".", help="куда писать/читать MAP.md и map.json")
     ap.add_argument("--source", default=None,
                     help="офлайн-реплей: JSON захвата {captured_at, profile, repos}")
+    ap.add_argument("--capture-out", default=None,
+                    help="записать улику-захват рядом с картой (для детерминированного drift --source)")
     args = ap.parse_args()
     root = Path(args.root).resolve()
     if args.command == "status":
         return cmd_status(root)
     try:
         if args.command == "snapshot":
-            return cmd_snapshot(root, args.login, args.source)
+            return cmd_snapshot(root, args.login, args.source, args.capture_out)
         return cmd_drift(root, args.login, args.source)
     except Exception as e:
         print("API недоступен или ответ неожиданный: %s" % e)
