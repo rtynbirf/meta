@@ -1,7 +1,7 @@
 name: meta-map
 on:
   push:
-    branches: [main]
+    branches: [ main ]
   schedule:
     - cron: "7 6 * * *"
   workflow_dispatch: {}
@@ -11,18 +11,18 @@ jobs:
   map:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # был v4 — канон М-28
-      - name: Пересобрать карту из живого публичного API
-        run: python3 meta_snapshot.py snapshot --login rtynbirf --root .
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # был v4 — канон М-28
+      - name: Пересобрать карту из живого публичного API (улика-захват едет вместе с картой)
+        run: python3 meta_snapshot.py snapshot --login rtynbirf --root . --capture-out api-capture.json
       - name: Вселить обновлённую карту, если она изменилась
         run: |
           git config user.name "meta-bot"
           git config user.email "meta-bot@users.noreply.github.com"
-          git add MAP.md map.json
+          git add MAP.md map.json api-capture.json
           if git diff --cached --quiet; then
             echo "карта актуальна"
           else
-            git commit -qm "meta: карта пересобрана из живого API"
+            git commit -qm "meta: карта+захват пересобраны из живого API"
             ok=""
             for i in 1 2 3; do
               if git push origin HEAD:main; then ok=1; break; fi
