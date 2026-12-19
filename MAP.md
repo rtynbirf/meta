@@ -1,7 +1,7 @@
 # МЕТА-КАРТА ВСЕЛЕННОЙ rtynbirf
 
 Собрана `meta_snapshot.py` из публичного API GitHub: только данные, видимые любому.
-Сборка: `2026-12-19T07:40:27+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
+Сборка: `2026-12-19T11:53:11+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
 
 ## Итог
 
@@ -34,12 +34,12 @@
 | domovoy | 2026-12-19 | PowerShell | 0 |
 | domovoy-ritual | 2026-12-19 | Python | 0 |
 | domovoy-tweaker | 2026-12-19 | PowerShell | 0 |
-| door-zero | 2026-12-18 | Python | 0 |
+| door-zero | 2026-12-19 | Python | 0 |
 | edinyy-svod | 2026-12-19 | Python | 0 |
 | ekonomika | 2026-12-19 | Python | 0 |
 | ekspozicii | 2026-12-19 | HTML | 0 |
 | factum | 2026-12-19 | Python | 0 |
-| fond-host | 2026-12-18 | Python | 0 |
+| fond-host | 2026-12-19 | Python | 0 |
 | free-man | 2026-12-19 | Python | 0 |
 | genesis-v05 | 2026-12-19 | Python | 0 |
 | github-doctrine | 2026-12-19 | Python | 0 |
@@ -52,13 +52,13 @@
 | inv-automat | 2026-12-19 | Python | 0 |
 | invariant-manifest | 2026-12-19 | Python | 0 |
 | karaoke-dream | 2026-12-19 | Python | 0 |
-| karta | 2026-12-18 | Python | 0 |
+| karta | 2026-12-19 | Python | 0 |
 | kb | 2026-12-19 | Python | 0 |
 | khozyain | 2026-12-19 | Python | 0 |
 | language-through-the-ages | 2026-12-19 | HTML | 0 |
 | lean-canon | 2026-12-19 | Lean | 1 |
 | lex-domus | 2026-12-19 | Python | 0 |
-| lex-naturae | 2026-12-18 | Python | 0 |
+| lex-naturae | 2026-12-19 | Python | 0 |
 | lfs-core | 2026-12-19 | Python | 0 |
 | linguistic-code | 2026-12-19 | Python | 0 |
 | markitdown | 2026-12-19 | Python | 0 |
@@ -98,7 +98,7 @@
 | ruvson-lyrics | 2026-12-19 | JavaScript | 0 |
 | ruvson-rse2 | 2026-12-19 | Python | 0 |
 | singulyar | 2026-12-19 | HTML | 0 |
-| singulyar-a0-audit | 2026-12-18 | Python | 0 |
+| singulyar-a0-audit | 2026-12-19 | Python | 0 |
 | singulyar-llm | 2026-12-19 | Python | 0 |
 | svobodny-dom | 2026-12-19 | JavaScript | 0 |
 | task-graph-propagator | 2026-12-19 | Python | 0 |
