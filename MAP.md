@@ -1,19 +1,19 @@
 # МЕТА-КАРТА ВСЕЛЕННОЙ rtynbirf
 
 Собрана `meta_snapshot.py` из публичного API GitHub: только данные, видимые любому.
-Сборка: `2026-12-20T15:53:40+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
+Сборка: `2026-12-20T18:58:10+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
 
 ## Итог
 
 | Показатель | Значение |
 |---|---|
-| repos | <!--c:repos-->91<!--/c--> |
-| repos_listed | <!--c:repos_listed-->91<!--/c--> |
+| repos | <!--c:repos-->92<!--/c--> |
+| repos_listed | <!--c:repos_listed-->92<!--/c--> |
 | stars | <!--c:stars-->3<!--/c--> |
 | forks | <!--c:forks-->1<!--/c--> |
 | languages | <!--c:languages-->7<!--/c--> |
-| pushed_30d | <!--c:pushed_30d-->91<!--/c--> |
-| repos_hash | <!--c:repos_hash-->c09c2effb16a<!--/c--> |
+| pushed_30d | <!--c:pushed_30d-->92<!--/c--> |
+| repos_hash | <!--c:repos_hash-->c51322939177<!--/c--> |
 
 ## Репозитории (информационно; бот пересобирает карту)
 
@@ -71,6 +71,7 @@
 | nous | 2026-12-20 | Python | 0 |
 | os-forge | 2026-12-20 | Python | 0 |
 | phoenix-engine | 2026-12-20 | HTML | 0 |
+| pid-integrity | 2026-12-20 | Python | 0 |
 | polimat-hub | 2026-12-20 | Python | 0 |
 | polimat-task174 | 2026-12-20 | Python | 0 |
 | polymat-hive | 2026-12-20 | Python | 0 |
