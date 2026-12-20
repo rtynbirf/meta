@@ -1,8 +1,7 @@
 # МЕТА-КАРТА ВСЕЛЕННОЙ rtynbirf
 
 Собрана `meta_snapshot.py` из публичного API GitHub: только данные, видимые любому.
-Сборка: `2026-12-20T09:39:29+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
-живой API закрылся (HTTP Error 403: rate limit exceeded) — офлайн-реплей захвата. Пропуски заполнит бот из живого API.
+Сборка: `2026-12-20T10:04:03+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
 
 ## Итог
 
@@ -53,7 +52,7 @@
 | inv-automat | 2026-12-20 | Python | 0 |
 | invariant-manifest | 2026-12-20 | Python | 0 |
 | karaoke-dream | 2026-12-20 | Python | 0 |
-| karta | 2026-12-19 | Python | 0 |
+| karta | 2026-12-20 | Python | 0 |
 | kb | 2026-12-20 | Python | 0 |
 | khozyain | 2026-12-20 | Python | 0 |
 | language-through-the-ages | 2026-12-20 | HTML | 0 |
@@ -66,7 +65,7 @@
 | meta | 2026-12-20 | Python | 0 |
 | meta-layer-kit | 2026-12-20 | Python | 0 |
 | mirror-vault | 2026-12-20 | Python | 0 |
-| nemoy-svidetel | 2026-12-19 | Python | 0 |
+| nemoy-svidetel | 2026-12-20 | Python | 0 |
 | neutral-browser | 2026-12-20 | Rust | 0 |
 | noosetka | 2026-12-20 | Python | 0 |
 | nous | 2026-12-20 | Python | 0 |
