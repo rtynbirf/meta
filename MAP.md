@@ -1,7 +1,7 @@
 # МЕТА-КАРТА ВСЕЛЕННОЙ rtynbirf
 
 Собрана `meta_snapshot.py` из публичного API GitHub: только данные, видимые любому.
-Сборка: `2026-12-22T07:40:33+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
+Сборка: `2026-12-22T13:51:51+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
 
 ## Итог
 
@@ -39,7 +39,7 @@
 | ekonomika | 2026-12-22 | Python | 0 |
 | ekspozicii | 2026-12-22 | HTML | 0 |
 | factum | 2026-12-22 | Python | 0 |
-| fond-host | 2026-12-21 | Python | 0 |
+| fond-host | 2026-12-22 | Python | 0 |
 | free-man | 2026-12-22 | Python | 0 |
 | genesis-v05 | 2026-12-22 | Python | 0 |
 | github-doctrine | 2026-12-22 | Python | 0 |
@@ -58,7 +58,7 @@
 | language-through-the-ages | 2026-12-22 | HTML | 0 |
 | lean-canon | 2026-12-22 | Lean | 1 |
 | lex-domus | 2026-12-22 | Python | 0 |
-| lex-naturae | 2026-12-21 | Python | 0 |
+| lex-naturae | 2026-12-22 | Python | 0 |
 | lfs-core | 2026-12-22 | Python | 0 |
 | linguistic-code | 2026-12-22 | Python | 0 |
 | markitdown | 2026-12-22 | Python | 0 |
@@ -99,7 +99,7 @@
 | ruvson-lyrics | 2026-12-22 | JavaScript | 0 |
 | ruvson-rse2 | 2026-12-22 | Python | 0 |
 | singulyar | 2026-12-22 | HTML | 0 |
-| singulyar-a0-audit | 2026-12-21 | Python | 0 |
+| singulyar-a0-audit | 2026-12-22 | Python | 0 |
 | singulyar-llm | 2026-12-22 | Python | 0 |
 | svobodny-dom | 2026-12-22 | JavaScript | 0 |
 | task-graph-propagator | 2026-12-22 | Python | 0 |
