@@ -1,7 +1,7 @@
 # МЕТА-КАРТА ВСЕЛЕННОЙ rtynbirf
 
 Собрана `meta_snapshot.py` из публичного API GitHub: только данные, видимые любому.
-Сборка: `2026-12-23T01:22:07+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
+Сборка: `2026-12-23T07:39:33+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
 
 ## Итог
 
@@ -52,13 +52,13 @@
 | inv-automat | 2026-12-23 | Python | 0 |
 | invariant-manifest | 2026-12-23 | Python | 0 |
 | karaoke-dream | 2026-12-23 | Python | 0 |
-| karta | 2026-12-22 | Python | 0 |
+| karta | 2026-12-23 | Python | 0 |
 | kb | 2026-12-23 | Python | 0 |
 | khozyain | 2026-12-23 | Python | 0 |
 | language-through-the-ages | 2026-12-23 | HTML | 0 |
 | lean-canon | 2026-12-23 | Lean | 1 |
 | lex-domus | 2026-12-23 | Python | 0 |
-| lex-naturae | 2026-12-22 | Python | 0 |
+| lex-naturae | 2026-12-23 | Python | 0 |
 | lfs-core | 2026-12-23 | Python | 0 |
 | linguistic-code | 2026-12-23 | Python | 0 |
 | markitdown | 2026-12-23 | Python | 0 |
