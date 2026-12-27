@@ -1,19 +1,19 @@
 # МЕТА-КАРТА ВСЕЛЕННОЙ rtynbirf
 
 Собрана `meta_snapshot.py` из публичного API GitHub: только данные, видимые любому.
-Сборка: `2026-12-27T02:34:51+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
+Сборка: `2026-12-27T09:13:21+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
 
 ## Итог
 
 | Показатель | Значение |
 |---|---|
-| repos | <!--c:repos-->92<!--/c--> |
-| repos_listed | <!--c:repos_listed-->92<!--/c--> |
+| repos | <!--c:repos-->93<!--/c--> |
+| repos_listed | <!--c:repos_listed-->93<!--/c--> |
 | stars | <!--c:stars-->3<!--/c--> |
 | forks | <!--c:forks-->1<!--/c--> |
 | languages | <!--c:languages-->7<!--/c--> |
-| pushed_30d | <!--c:pushed_30d-->92<!--/c--> |
-| repos_hash | <!--c:repos_hash-->c51322939177<!--/c--> |
+| pushed_30d | <!--c:pushed_30d-->93<!--/c--> |
+| repos_hash | <!--c:repos_hash-->8b2bb22a54e6<!--/c--> |
 
 ## Репозитории (информационно; бот пересобирает карту)
 
@@ -52,7 +52,7 @@
 | inv-automat | 2026-12-27 | Python | 0 |
 | invariant-manifest | 2026-12-27 | Python | 0 |
 | karaoke-dream | 2026-12-27 | Python | 0 |
-| karta | 2026-12-26 | Python | 0 |
+| karta | 2026-12-27 | Python | 0 |
 | kb | 2026-12-27 | Python | 0 |
 | khozyain | 2026-12-27 | Python | 0 |
 | language-through-the-ages | 2026-12-27 | HTML | 0 |
@@ -84,6 +84,7 @@
 | polymath-os | 2026-12-27 | Python | 0 |
 | polymath-stckg-core | 2026-12-27 | Lean | 0 |
 | polymath-tools-atlas | 2026-12-27 | HTML | 0 |
+| protochelovek | 2026-12-27 | Python | 0 |
 | red-thread-debt-audit | 2026-12-27 | Python | 0 |
 | release-vault | 2026-12-27 | Python | 0 |
 | relomat | 2026-12-27 | Python | 0 |
