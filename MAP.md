@@ -1,19 +1,19 @@
 # МЕТА-КАРТА ВСЕЛЕННОЙ rtynbirf
 
 Собрана `meta_snapshot.py` из публичного API GitHub: только данные, видимые любому.
-Сборка: `2026-12-28T08:01:29+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
+Сборка: `2026-12-28T16:20:40+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
 
 ## Итог
 
 | Показатель | Значение |
 |---|---|
-| repos | <!--c:repos-->93<!--/c--> |
-| repos_listed | <!--c:repos_listed-->93<!--/c--> |
+| repos | <!--c:repos-->94<!--/c--> |
+| repos_listed | <!--c:repos_listed-->94<!--/c--> |
 | stars | <!--c:stars-->3<!--/c--> |
 | forks | <!--c:forks-->1<!--/c--> |
 | languages | <!--c:languages-->7<!--/c--> |
-| pushed_30d | <!--c:pushed_30d-->93<!--/c--> |
-| repos_hash | <!--c:repos_hash-->8b2bb22a54e6<!--/c--> |
+| pushed_30d | <!--c:pushed_30d-->94<!--/c--> |
+| repos_hash | <!--c:repos_hash-->d86c74fd8ea7<!--/c--> |
 
 ## Репозитории (информационно; бот пересобирает карту)
 
@@ -34,7 +34,7 @@
 | domovoy | 2026-12-28 | PowerShell | 0 |
 | domovoy-ritual | 2026-12-28 | Python | 0 |
 | domovoy-tweaker | 2026-12-28 | PowerShell | 0 |
-| door-zero | 2026-12-27 | Python | 0 |
+| door-zero | 2026-12-28 | Python | 0 |
 | edinyy-svod | 2026-12-28 | Python | 0 |
 | ekonomika | 2026-12-28 | Python | 0 |
 | ekspozicii | 2026-12-28 | HTML | 0 |
@@ -58,7 +58,7 @@
 | language-through-the-ages | 2026-12-28 | HTML | 0 |
 | lean-canon | 2026-12-28 | Lean | 1 |
 | lex-domus | 2026-12-28 | Python | 0 |
-| lex-naturae | 2026-12-27 | Python | 0 |
+| lex-naturae | 2026-12-28 | Python | 0 |
 | lfs-core | 2026-12-28 | Python | 0 |
 | linguistic-code | 2026-12-28 | Python | 0 |
 | markitdown | 2026-12-28 | Python | 0 |
@@ -100,7 +100,7 @@
 | ruvson-lyrics | 2026-12-28 | JavaScript | 0 |
 | ruvson-rse2 | 2026-12-28 | Python | 0 |
 | singulyar | 2026-12-28 | HTML | 0 |
-| singulyar-a0-audit | 2026-12-27 | Python | 0 |
+| singulyar-a0-audit | 2026-12-28 | Python | 0 |
 | singulyar-llm | 2026-12-28 | Python | 0 |
 | svobodny-dom | 2026-12-28 | JavaScript | 0 |
 | task-graph-propagator | 2026-12-28 | Python | 0 |
@@ -111,6 +111,7 @@
 | voice-atlas-llm | 2026-12-28 | Python | 1 |
 | web-evolution-1991-2026 | 2026-12-28 | HTML | 0 |
 | windows-chronicle | 2026-12-28 | Python | 0 |
+| witness-protocol | 2026-12-28 | Python | 0 |
 | yazyk-skvoz-epohi | 2026-12-28 | HTML | 0 |
 
 ---
