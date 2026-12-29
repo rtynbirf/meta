@@ -1,19 +1,19 @@
 # МЕТА-КАРТА ВСЕЛЕННОЙ rtynbirf
 
 Собрана `meta_snapshot.py` из публичного API GitHub: только данные, видимые любому.
-Сборка: `2026-12-29T17:05:16+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
+Сборка: `2026-12-29T23:40:28+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
 
 ## Итог
 
 | Показатель | Значение |
 |---|---|
-| repos | <!--c:repos-->94<!--/c--> |
-| repos_listed | <!--c:repos_listed-->94<!--/c--> |
+| repos | <!--c:repos-->95<!--/c--> |
+| repos_listed | <!--c:repos_listed-->95<!--/c--> |
 | stars | <!--c:stars-->3<!--/c--> |
 | forks | <!--c:forks-->1<!--/c--> |
 | languages | <!--c:languages-->7<!--/c--> |
-| pushed_30d | <!--c:pushed_30d-->94<!--/c--> |
-| repos_hash | <!--c:repos_hash-->d86c74fd8ea7<!--/c--> |
+| pushed_30d | <!--c:pushed_30d-->95<!--/c--> |
+| repos_hash | <!--c:repos_hash-->945981a02db9<!--/c--> |
 
 ## Репозитории (информационно; бот пересобирает карту)
 
@@ -55,6 +55,7 @@
 | karta | 2026-12-29 | Python | 0 |
 | kb | 2026-12-29 | Python | 0 |
 | khozyain | 2026-12-29 | Python | 0 |
+| khozyain-mirror | 2026-12-29 | Python | 0 |
 | language-through-the-ages | 2026-12-29 | HTML | 0 |
 | lean-canon | 2026-12-29 | Lean | 1 |
 | lex-domus | 2026-12-29 | Python | 0 |
