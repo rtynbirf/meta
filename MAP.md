@@ -1,7 +1,7 @@
 # МЕТА-КАРТА ВСЕЛЕННОЙ rtynbirf
 
 Собрана `meta_snapshot.py` из публичного API GitHub: только данные, видимые любому.
-Сборка: `2026-12-30T12:50:49+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
+Сборка: `2026-12-30T13:23:53+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
 
 ## Итог
 
@@ -28,7 +28,7 @@
 | code | 2026-12-30 | Python | 0 |
 | combain-v2 | 2026-12-30 | JavaScript | 0 |
 | commons | 2026-12-30 | Python | 0 |
-| disciplina-myshleniya | 2026-12-29 | HTML | 0 |
+| disciplina-myshleniya | 2026-12-30 | HTML | 0 |
 | dogovor | 2026-12-30 | Python | 0 |
 | domovenok | 2026-12-30 | TypeScript | 0 |
 | domovoy | 2026-12-30 | PowerShell | 0 |
@@ -58,21 +58,21 @@
 | khozyain-mirror | 2026-12-30 | Python | 0 |
 | language-through-the-ages | 2026-12-30 | HTML | 0 |
 | lean-canon | 2026-12-30 | Lean | 1 |
-| lex-domus | 2026-12-29 | Python | 0 |
+| lex-domus | 2026-12-30 | Python | 0 |
 | lex-naturae | 2026-12-30 | Python | 0 |
 | lfs-core | 2026-12-30 | Python | 0 |
 | linguistic-code | 2026-12-30 | Python | 0 |
 | markitdown | 2026-12-30 | Python | 0 |
 | meta | 2026-12-30 | Python | 0 |
 | meta-layer-kit | 2026-12-30 | Python | 0 |
-| mirror-vault | 2026-12-29 | Python | 0 |
+| mirror-vault | 2026-12-30 | Python | 0 |
 | nemoy-svidetel | 2026-12-30 | Python | 0 |
 | neutral-browser | 2026-12-30 | Rust | 0 |
 | noosetka | 2026-12-30 | Python | 0 |
 | nous | 2026-12-30 | Python | 0 |
 | os-forge | 2026-12-30 | Python | 0 |
-| phoenix-engine | 2026-12-29 | HTML | 0 |
-| pid-integrity | 2026-12-29 | Python | 0 |
+| phoenix-engine | 2026-12-30 | HTML | 0 |
+| pid-integrity | 2026-12-30 | Python | 0 |
 | polimat-hub | 2026-12-30 | Python | 0 |
 | polimat-task174 | 2026-12-30 | Python | 0 |
 | polymat-hive | 2026-12-30 | Python | 0 |
@@ -85,7 +85,7 @@
 | polymath-os | 2026-12-30 | Python | 0 |
 | polymath-stckg-core | 2026-12-30 | Lean | 0 |
 | polymath-tools-atlas | 2026-12-30 | HTML | 0 |
-| protochelovek | 2026-12-29 | Python | 0 |
+| protochelovek | 2026-12-30 | Python | 0 |
 | red-thread-debt-audit | 2026-12-30 | Python | 0 |
 | release-vault | 2026-12-30 | Python | 0 |
 | relomat | 2026-12-30 | Python | 0 |
@@ -103,12 +103,12 @@
 | singulyar | 2026-12-30 | HTML | 0 |
 | singulyar-a0-audit | 2026-12-30 | Python | 0 |
 | singulyar-llm | 2026-12-30 | Python | 0 |
-| svobodny-dom | 2026-12-29 | JavaScript | 0 |
+| svobodny-dom | 2026-12-30 | JavaScript | 0 |
 | task-graph-propagator | 2026-12-30 | Python | 0 |
 | uace | 2026-12-30 | JavaScript | 0 |
 | uace-pml | 2026-12-30 | JavaScript | 0 |
 | uace-polymat | 2026-12-30 | JavaScript | 0 |
-| universal-agent | 2026-12-29 | Python | 0 |
+| universal-agent | 2026-12-30 | Python | 0 |
 | voice-atlas-llm | 2026-12-30 | Python | 1 |
 | web-evolution-1991-2026 | 2026-12-30 | HTML | 0 |
 | windows-chronicle | 2026-12-30 | Python | 0 |
