@@ -2,7 +2,7 @@
  "hologram": 1,
  "root": "05393409d291731dbd910eddfe4e16fec33ece40a1f7596a123db6d32aaa96de",
  "n": 95,
- "storage": 89,
+ "storage": 61,
  "r": 3,
  "self": {
   "name": "meta",
@@ -398,6 +398,12 @@
    "desc": "meta-layer-kit: единый ZIP набора мета-управления",
    "lang": "Python",
    "cluster": ""
+  },
+  {
+   "name": "voice-atlas-llm",
+   "desc": "Атлас-LLM: модель-эксперт по клонированию голоса (дизентанглмент, TTS/VC/SVC/SVS) — LoRA-обучение на корпусе атласа 2026, RAG, гейты качества",
+   "lang": "Python",
+   "cluster": "ATLASES"
   }
  ]
 }
