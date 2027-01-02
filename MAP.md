@@ -1,7 +1,7 @@
 # МЕТА-КАРТА ВСЕЛЕННОЙ rtynbirf
 
 Собрана `meta_snapshot.py` из публичного API GitHub: только данные, видимые любому.
-Сборка: `2027-01-02T03:49:10+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
+Сборка: `2027-01-02T11:02:01+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
 
 ## Итог
 
@@ -41,7 +41,7 @@
 | factum | 2027-01-02 | Python | 0 |
 | fond-host | 2027-01-01 | Python | 0 |
 | free-man | 2027-01-01 | Python | 0 |
-| genesis-v05 | 2026-12-31 | Python | 0 |
+| genesis-v05 | 2027-01-02 | Python | 0 |
 | github-doctrine | 2027-01-01 | Python | 0 |
 | github-runbook | 2027-01-02 | Python | 0 |
 | global-practice-atlas | 2027-01-02 | Python | 0 |
@@ -52,7 +52,7 @@
 | inv-automat | 2027-01-02 | Python | 0 |
 | invariant-manifest | 2027-01-02 | Python | 0 |
 | karaoke-dream | 2027-01-02 | Python | 0 |
-| karta | 2027-01-01 | Python | 0 |
+| karta | 2027-01-02 | Python | 0 |
 | kb | 2027-01-02 | Python | 0 |
 | khozyain | 2027-01-02 | Python | 0 |
 | khozyain-mirror | 2027-01-02 | Python | 0 |
