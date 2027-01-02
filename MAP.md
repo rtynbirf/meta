@@ -1,7 +1,7 @@
 # МЕТА-КАРТА ВСЕЛЕННОЙ rtynbirf
 
 Собрана `meta_snapshot.py` из публичного API GitHub: только данные, видимые любому.
-Сборка: `2027-01-02T11:17:12+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
+Сборка: `2027-01-02T11:47:54+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
 
 ## Итог
 
@@ -35,12 +35,12 @@
 | domovoy | 2027-01-01 | PowerShell | 0 |
 | domovoy-ritual | 2027-01-01 | Python | 0 |
 | domovoy-tweaker | 2027-01-02 | PowerShell | 0 |
-| door-zero | 2027-01-01 | Python | 0 |
+| door-zero | 2027-01-02 | Python | 0 |
 | edinyy-svod | 2027-01-02 | Python | 0 |
 | ekonomika | 2027-01-01 | Python | 0 |
 | ekspozicii | 2027-01-01 | HTML | 0 |
 | factum | 2027-01-02 | Python | 0 |
-| fond-host | 2027-01-01 | Python | 0 |
+| fond-host | 2027-01-02 | Python | 0 |
 | free-man | 2027-01-01 | Python | 0 |
 | genesis-v05 | 2027-01-02 | Python | 0 |
 | github-doctrine | 2027-01-01 | Python | 0 |
@@ -60,7 +60,7 @@
 | language-through-the-ages | 2027-01-01 | HTML | 0 |
 | lean-canon | 2027-01-01 | Lean | 1 |
 | lex-domus | 2027-01-02 | Python | 0 |
-| lex-naturae | 2027-01-01 | Python | 0 |
+| lex-naturae | 2027-01-02 | Python | 0 |
 | lfs-core | 2027-01-02 | Python | 0 |
 | linguistic-code | 2027-01-01 | Python | 0 |
 | markitdown | 2027-01-02 | Python | 0 |
@@ -102,7 +102,7 @@
 | ruvson-lyrics | 2027-01-02 | JavaScript | 0 |
 | ruvson-rse2 | 2027-01-01 | Python | 0 |
 | singulyar | 2027-01-02 | HTML | 0 |
-| singulyar-a0-audit | 2027-01-01 | Python | 0 |
+| singulyar-a0-audit | 2027-01-02 | Python | 0 |
 | singulyar-llm | 2027-01-02 | Python | 0 |
 | svobodny-dom | 2027-01-02 | JavaScript | 0 |
 | task-graph-propagator | 2027-01-01 | Python | 0 |
