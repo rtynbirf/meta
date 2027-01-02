@@ -1,7 +1,7 @@
 # МЕТА-КАРТА ВСЕЛЕННОЙ rtynbirf
 
 Собрана `meta_snapshot.py` из публичного API GitHub: только данные, видимые любому.
-Сборка: `2027-01-02T11:47:54+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
+Сборка: `2027-01-02T13:29:14+00:00`. Без ключей, без секретов. Числа — только маркеры; руками счётчик запрещён.
 
 ## Итог
 
@@ -11,7 +11,7 @@
 | repos_listed | <!--c:repos_listed-->96<!--/c--> |
 | stars | <!--c:stars-->3<!--/c--> |
 | forks | <!--c:forks-->1<!--/c--> |
-| languages | <!--c:languages-->8<!--/c--> |
+| languages | <!--c:languages-->7<!--/c--> |
 | pushed_30d | <!--c:pushed_30d-->96<!--/c--> |
 | repos_hash | <!--c:repos_hash-->230812e80bfb<!--/c--> |
 
@@ -28,7 +28,7 @@
 | code | 2027-01-02 | Python | 0 |
 | combain-v2 | 2027-01-02 | JavaScript | 0 |
 | commons | 2027-01-02 | Python | 0 |
-| dashboard | 2027-01-02 | CSS | 0 |
+| dashboard | 2027-01-02 | HTML | 0 |
 | disciplina-myshleniya | 2027-01-02 | HTML | 0 |
 | dogovor | 2027-01-02 | Python | 0 |
 | domovenok | 2027-01-01 | TypeScript | 0 |
